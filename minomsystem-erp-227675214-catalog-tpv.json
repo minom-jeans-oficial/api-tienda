@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T12:07:55.758Z",
-  "timestamp_ms": 1795867762319,
+  "generated_at": "2026-11-28T12:22:57.037Z",
+  "timestamp_ms": 1795868666989,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -6779,7 +6779,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 212
+          "stock": 211
         },
         {
           "variation_id": "POLL3404-Surtido-Surtido-MINOM ARGERICH",
@@ -7134,7 +7134,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 67
+          "stock": 66
         },
         {
           "variation_id": "SHOR1716-Surtido-Surtido-MINOM ARGERICH",
@@ -7212,7 +7212,7 @@
           "store_id": "MINOM ARGERICH",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 395
+          "stock": 394
         }
       ],
       "prices": [
@@ -7347,7 +7347,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 163
+          "stock": 162
         },
         {
           "variation_id": "SHOR4263-Surtido-Surtido-MINOM ARGERICH",
@@ -9070,7 +9070,7 @@
           "store_id": "MINOM ARGERICH",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 248
+          "stock": 242
         }
       ],
       "prices": [
@@ -9915,7 +9915,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 223
+          "stock": 222
         },
         {
           "variation_id": "BERM4398-Surtido-Surtido-MINOM ARGERICH",
@@ -12155,7 +12155,7 @@
           "store_id": "MINOM ARGERICH",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 400
+          "stock": 397
         }
       ],
       "prices": [
@@ -12226,7 +12226,7 @@
           "store_id": "MINOM ARGERICH",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 300
+          "stock": 296
         }
       ],
       "prices": [
@@ -12333,6 +12333,77 @@
         }
       ],
       "lastUpdate": "2026-11-27T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "POLL3365",
+      "sku": "Poll012",
+      "secondarySku": "Poll012",
+      "model": "Brillos",
+      "name": "Brillos",
+      "price": 20000,
+      "minor_surcharge": 0,
+      "category": "Pollera",
+      "categoryName": "Pollera",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Rigido",
+      "ageGroup": "Teens",
+      "sizes": "Surtido,34,36,38,40,42,44",
+      "colors": "Surtido",
+      "image": "https://drive.google.com/thumbnail?id=1z2_MjkC3ZbXr9Mp8vHjqqzHekrqAFb6R&sz=s600-rw",
+      "variations": [
+        {
+          "variation_id": "POLL3365-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 300
+        },
+        {
+          "variation_id": "POLL3365-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 300
+        }
+      ],
+      "prices": [
+        {
+          "id": "POLL3365-Mayor",
+          "variedad_id": "POLL3365-Mayor",
+          "nombre": "Mayor",
+          "variedad": "Mayor",
+          "precio": 20000,
+          "precio_unitario": 20000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "POLL3365-Menor",
+          "variedad_id": "POLL3365-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 25000,
+          "precio_unitario": 25000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "POLL3365-Curva",
+          "variedad_id": "POLL3365-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 18000,
+          "precio_unitario": 18000,
+          "cantidad_minima": 6,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-11-28T03:00:00.000Z",
       "fecha_creacion": ""
     }
   ],
@@ -17730,6 +17801,38 @@
         "precio": 18000,
         "precio_unitario": 18000,
         "cantidad_minima": 5,
+        "visible": false
+      }
+    ],
+    "POLL3365": [
+      {
+        "id": "POLL3365-Mayor",
+        "variedad_id": "POLL3365-Mayor",
+        "nombre": "Mayor",
+        "variedad": "Mayor",
+        "precio": 20000,
+        "precio_unitario": 20000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "POLL3365-Menor",
+        "variedad_id": "POLL3365-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 25000,
+        "precio_unitario": 25000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "POLL3365-Curva",
+        "variedad_id": "POLL3365-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 18000,
+        "precio_unitario": 18000,
+        "cantidad_minima": 6,
         "visible": false
       }
     ]
