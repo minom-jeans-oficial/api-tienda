@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T14:07:55.408Z",
-  "timestamp_ms": 1796134155650,
+  "generated_at": "2026-12-01T14:22:55.338Z",
+  "timestamp_ms": 1796135086917,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -1499,7 +1499,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": -90
+          "stock": -91
         },
         {
           "variation_id": "CINT4721-Surtido-Surtido-MINOM ARGERICH",
@@ -7347,7 +7347,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 151
+          "stock": 150
         },
         {
           "variation_id": "SHOR4263-Surtido-Surtido-MINOM ARGERICH",
@@ -10392,7 +10392,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 261
+          "stock": 260
         },
         {
           "variation_id": "SHOR7949-Surtido-Surtido-MINOM ARGERICH",
@@ -11315,7 +11315,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 271
+          "stock": 269
         },
         {
           "variation_id": "POLL8145-Surtido-Surtido-MINOM ARGERICH",
@@ -11884,7 +11884,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 363
+          "stock": 362
         },
         {
           "variation_id": "OFER2647-Surtido-Surtido-MINOM ARGERICH",
@@ -12148,7 +12148,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 398
+          "stock": 397
         },
         {
           "variation_id": "WIDE5679-Surtido-Surtido-MINOM ARGERICH",
@@ -12631,8 +12631,8 @@
     "TIPO_REGISTRO_PRODUCTO": "PRODUCTO SIMPLE",
     "TIPO_REGISTRO_PRECIO": "PRECIO VARIABLE",
     "EXCLUIR_SURTIDOS_VARIANTES": true,
-    "DOLAR_BLUE_VENTA": "1660",
-    "DOLAR_BLUE_COMPRA": "1680",
+    "DOLAR_BLUE_VENTA": "1650",
+    "DOLAR_BLUE_COMPRA": "1670",
     "CLAVE_FILESTACK": "Auk3AeOUQ8GjiLOL1WBvkz",
     "SIN_IMAGEN": "BD_CONFIGURACION_GENERAL_Images/Skypia Underwear.SIN_IMAGEN.031857.png",
     "LIMITE_IMAGENES_PRODUCTO": 10,
