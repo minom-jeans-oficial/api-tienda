@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T03:09:17.359Z",
-  "generation_ms": 2604,
+  "generated_at": "2026-12-04T06:44:03.897Z",
+  "generation_ms": 3374,
   "store_mode": "MULTI_VARIEDAD",
   "total_products": 174,
   "skipped_no_publicar": 0,
   "build_errors": 0,
-  "feed_hash": "89af69ea031a98d2433ffbe74d57e3f7",
+  "feed_hash": "c9bf076d2d682188a1e8a70ed7d228c8",
   "products": [
     {
       "sku": "BAGG3524",
@@ -932,7 +932,7 @@
     },
     {
       "sku": "BERM7459",
-      "woo_id": 119,
+      "woo_id": null,
       "type": "variable",
       "status": "publish",
       "name": "Bermuda - Oxido bagy",
@@ -1053,7 +1053,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "9a1616e7d1cae78fe0a397aa90f53cbf"
+      "data_hash": "8232dfebc72b89d13f2a064a09a6204c"
     },
     {
       "sku": "BERM8322",
@@ -2462,7 +2462,7 @@
     },
     {
       "sku": "PANT2259",
-      "woo_id": 194,
+      "woo_id": null,
       "type": "variable",
       "status": "publish",
       "name": "Moon - Negro",
@@ -2583,7 +2583,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "32f9a228045303023793b128b1a6d23e"
+      "data_hash": "602b5ca10a5c97fc1f3cefae3dad5f3b"
     },
     {
       "sku": "PANT2545",
@@ -2884,7 +2884,7 @@
     },
     {
       "sku": "PANT2683",
-      "woo_id": 485,
+      "woo_id": null,
       "type": "variable",
       "status": "publish",
       "name": "Clasico Recto - Wide recto chocolate",
@@ -2992,7 +2992,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "7b0424430f4aaa1a4846f296ba27387a"
+      "data_hash": "ab1faf90166c2ee91ef69652d366c870"
     },
     {
       "sku": "PANT2841",
@@ -3233,11 +3233,11 @@
     },
     {
       "sku": "PANT3144",
-      "woo_id": null,
+      "woo_id": 815,
       "type": "variable",
       "status": "publish",
       "name": "Baggy - BAGY NEGRO",
-      "short_description": "Detalle de talle y material para BAGY NEGRO",
+      "short_description": "El Bagy Negro definitivo: denim rígido y calce relajado para marcar tendencia diaria. ✨🖤",
       "category": "INDUMENTARIA>Baggy",
       "brand": "MINOM OFICIAL",
       "regular_price": "",
@@ -3341,7 +3341,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "0a2e48e1f7b47b43609dc37f9ab504f2"
+      "data_hash": "1d19a656a587deb44907373602c03ffa"
     },
     {
       "sku": "PANT3169",
@@ -3457,7 +3457,7 @@
     },
     {
       "sku": "PANT3194",
-      "woo_id": 299,
+      "woo_id": null,
       "type": "variable",
       "status": "publish",
       "name": "Slouchy - Slouchy negro",
@@ -3565,7 +3565,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "c9ee4d82731d95758403325306d9aa59"
+      "data_hash": "1e27dfc90fce75838337560bd6e44493"
     },
     {
       "sku": "PANT3236",
@@ -3793,7 +3793,7 @@
     },
     {
       "sku": "PANT3290",
-      "woo_id": 26,
+      "woo_id": null,
       "type": "variable",
       "status": "publish",
       "name": "Baggy - Estampado negro con reguladores",
@@ -3901,11 +3901,11 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "36a9c692b81b21402d64c2e06ae94776"
+      "data_hash": "f4c91dec8f89ac0431704cce93b3fe9c"
     },
     {
       "sku": "PANT3628",
-      "woo_id": 248,
+      "woo_id": null,
       "type": "variable",
       "status": "publish",
       "name": "Maxi Wide - Elastizado azul",
@@ -4026,11 +4026,11 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "efb7554dd9d1777da91ad8deaae60aee"
+      "data_hash": "ae6d56bf31ca57e55df51e112070120f"
     },
     {
       "sku": "PANT3769",
-      "woo_id": 62,
+      "woo_id": null,
       "type": "variable",
       "status": "publish",
       "name": "Baggy - Celeste con reguladores",
@@ -4138,11 +4138,11 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "7474fe6362b5c3f16af951751918a873"
+      "data_hash": "5f4600169a15f1e3547539001afb672a"
     },
     {
       "sku": "PANT3934",
-      "woo_id": 146,
+      "woo_id": null,
       "type": "variable",
       "status": "publish",
       "name": "Chupin - Ana celeste",
@@ -4250,7 +4250,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "dc1c677d2eb13a0c9e25a1e6bcbe1ffb"
+      "data_hash": "d7ecd7c20d071ca002db32f50e461fa2"
     },
     {
       "sku": "PANT4023",
@@ -4370,7 +4370,7 @@
       "type": "variable",
       "status": "publish",
       "name": "Baggy - Bagy blanco",
-      "short_description": "Detalle de talle y material para BAGY BLANCO",
+      "short_description": "El Bagy Blanco definitivo: corte relajado, tela rígida prémium y actitud urbana imparable. ✨👖",
       "category": "INDUMENTARIA>Baggy",
       "brand": "MINOM OFICIAL",
       "regular_price": "",
@@ -4487,7 +4487,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "dcdb7a6df120ccdecaa1b1e18b896f11"
+      "data_hash": "609d709ec1fab5745ff8e5b390c767a0"
     },
     {
       "sku": "PANT4385",
@@ -4603,7 +4603,7 @@
     },
     {
       "sku": "PANT4545",
-      "woo_id": 170,
+      "woo_id": null,
       "type": "variable",
       "status": "publish",
       "name": "Wide Leg - Gris Claro",
@@ -4711,7 +4711,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "5f0199f2edbdfdc07511233055828048"
+      "data_hash": "0938691aa85924bfa573e8af1f153524"
     },
     {
       "sku": "PANT4551",
@@ -6165,7 +6165,7 @@
     },
     {
       "sku": "PANT6545",
-      "woo_id": 506,
+      "woo_id": null,
       "type": "variable",
       "status": "publish",
       "name": "Clasico Recto - Wide recto bordo",
@@ -6273,11 +6273,11 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "e156d5a366e73edd8f5d526a5b657c80"
+      "data_hash": "ce1cb87f889cfc5240f28a745203644a"
     },
     {
       "sku": "PANT7106",
-      "woo_id": 275,
+      "woo_id": null,
       "type": "variable",
       "status": "publish",
       "name": "Clasico Recto - Wide recto tiro medio",
@@ -6385,7 +6385,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "e5b1cbc5f0ed4e314c479af101717b2c"
+      "data_hash": "570a646a947fe831f97809e47e42f099"
     },
     {
       "sku": "PANT7325",
@@ -7120,7 +7120,7 @@
     },
     {
       "sku": "PANT8212",
-      "woo_id": 527,
+      "woo_id": null,
       "type": "variable",
       "status": "publish",
       "name": "Clasico Recto - Recto tiro medio elastizado",
@@ -7228,7 +7228,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "2197367797fe7b9f2d638828e18e9d20"
+      "data_hash": "39df6b758d392cbef573c8238bd28187"
     },
     {
       "sku": "PANT8348",
@@ -8029,7 +8029,7 @@
     },
     {
       "sku": "PANT9048",
-      "woo_id": 221,
+      "woo_id": null,
       "type": "variable",
       "status": "publish",
       "name": "Baggy - Oxido",
@@ -8137,7 +8137,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "563b079b2d3728cb42646f5455ac1a89"
+      "data_hash": "2d0fbab7d7cb6fe8f77047299b20fe8b"
     },
     {
       "sku": "PANT9126",
@@ -8584,7 +8584,7 @@
     },
     {
       "sku": "PANT9862",
-      "woo_id": 548,
+      "woo_id": null,
       "type": "variable",
       "status": "publish",
       "name": "Clasico Recto - recto azul intenso",
@@ -8692,7 +8692,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "753383f50d818affd5ead8d3deca8be9"
+      "data_hash": "c6629252df7ad9e194484b86c9f4948d"
     },
     {
       "sku": "POLL3123",
@@ -10950,7 +10950,7 @@
     },
     {
       "sku": "TOP1511",
-      "woo_id": 473,
+      "woo_id": null,
       "type": "simple",
       "status": "publish",
       "name": "Top - Top colores",
@@ -10979,11 +10979,11 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "989b74faf86deb9b38e9594edca30fcf"
+      "data_hash": "0275071db8de1351141aac1003a4a616"
     },
     {
       "sku": "TOP2717",
-      "woo_id": 476,
+      "woo_id": null,
       "type": "simple",
       "status": "publish",
       "name": "Top - Importado",
@@ -11012,11 +11012,11 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "c08ce09f1f29e194e472c6e41549c533"
+      "data_hash": "cbfe3e81d9389f4836e65864de802be4"
     },
     {
       "sku": "TOP5629",
-      "woo_id": 479,
+      "woo_id": null,
       "type": "simple",
       "status": "publish",
       "name": "Top - Encaje",
@@ -11045,11 +11045,11 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "69439d39dabf668fcff590cf449dd952"
+      "data_hash": "3d6dcd089e7271ad0aa1e5d51fb3b310"
     },
     {
       "sku": "TOP5771",
-      "woo_id": 482,
+      "woo_id": null,
       "type": "simple",
       "status": "publish",
       "name": "Top - top 2",
@@ -11078,7 +11078,7 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "06fbe0290695e9cf1a16c35facda0be9"
+      "data_hash": "783ca1e99dcb1f9f881f37c6246c7389"
     },
     {
       "sku": "TOP9987",
@@ -16472,5 +16472,5 @@
       "data_hash": "237162ae2706cdcb9eec8551c3acb2b7"
     }
   ],
-  "timestamp_ms": 1796353758825
+  "timestamp_ms": 1796366645219
 }
