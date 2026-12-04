@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T17:22:59.274Z",
-  "timestamp_ms": 1796318683899,
+  "generated_at": "2026-12-04T14:23:03.800Z",
+  "timestamp_ms": 1796394271808,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -12405,6 +12405,148 @@
       ],
       "lastUpdate": "2026-11-28T03:00:00.000Z",
       "fecha_creacion": ""
+    },
+    {
+      "id": "SHOR7822",
+      "sku": "Shor038",
+      "secondarySku": "Shor038",
+      "model": "Elastizado Azul",
+      "name": "Elastizado Azul",
+      "price": 18000,
+      "minor_surcharge": 0,
+      "category": "Short",
+      "categoryName": "Short",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Elastizado",
+      "ageGroup": "Teens",
+      "sizes": "Surtido,34,36,38,40,42,44,46",
+      "colors": "Surtido",
+      "image": "",
+      "variations": [
+        {
+          "variation_id": "SHOR7822-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 350
+        },
+        {
+          "variation_id": "SHOR7822-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 350
+        }
+      ],
+      "prices": [
+        {
+          "id": "SHOR7822-Mayor",
+          "variedad_id": "SHOR7822-Mayor",
+          "nombre": "Mayor",
+          "variedad": "Mayor",
+          "precio": 18000,
+          "precio_unitario": 18000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "SHOR7822-Menor",
+          "variedad_id": "SHOR7822-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 23000,
+          "precio_unitario": 23000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "SHOR7822-Curva",
+          "variedad_id": "SHOR7822-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 16000,
+          "precio_unitario": 16000,
+          "cantidad_minima": 7,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-04T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "SHOR3276",
+      "sku": "Shor039",
+      "secondarySku": "Shor039",
+      "model": "Camu Gris",
+      "name": "Camu Gris",
+      "price": 17000,
+      "minor_surcharge": 0,
+      "category": "Short",
+      "categoryName": "Short",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Rigido",
+      "ageGroup": "Teens",
+      "sizes": "Surtido,34,36,38,40,42,44",
+      "colors": "Surtido",
+      "image": "",
+      "variations": [
+        {
+          "variation_id": "SHOR3276-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "SHOR3276-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        }
+      ],
+      "prices": [
+        {
+          "id": "SHOR3276-Mayor",
+          "variedad_id": "SHOR3276-Mayor",
+          "nombre": "Mayor",
+          "variedad": "Mayor",
+          "precio": 17000,
+          "precio_unitario": 17000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "SHOR3276-Menor",
+          "variedad_id": "SHOR3276-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 22000,
+          "precio_unitario": 22000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "SHOR3276-Curva",
+          "variedad_id": "SHOR3276-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 15000,
+          "precio_unitario": 15000,
+          "cantidad_minima": 6,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-04T03:00:00.000Z",
+      "fecha_creacion": ""
     }
   ],
   "clients": [
@@ -17832,6 +17974,70 @@
         "variedad": "Curva",
         "precio": 18000,
         "precio_unitario": 18000,
+        "cantidad_minima": 6,
+        "visible": false
+      }
+    ],
+    "SHOR7822": [
+      {
+        "id": "SHOR7822-Mayor",
+        "variedad_id": "SHOR7822-Mayor",
+        "nombre": "Mayor",
+        "variedad": "Mayor",
+        "precio": 18000,
+        "precio_unitario": 18000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "SHOR7822-Menor",
+        "variedad_id": "SHOR7822-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 23000,
+        "precio_unitario": 23000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "SHOR7822-Curva",
+        "variedad_id": "SHOR7822-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 16000,
+        "precio_unitario": 16000,
+        "cantidad_minima": 7,
+        "visible": false
+      }
+    ],
+    "SHOR3276": [
+      {
+        "id": "SHOR3276-Mayor",
+        "variedad_id": "SHOR3276-Mayor",
+        "nombre": "Mayor",
+        "variedad": "Mayor",
+        "precio": 17000,
+        "precio_unitario": 17000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "SHOR3276-Menor",
+        "variedad_id": "SHOR3276-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 22000,
+        "precio_unitario": 22000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "SHOR3276-Curva",
+        "variedad_id": "SHOR3276-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 15000,
+        "precio_unitario": 15000,
         "cantidad_minima": 6,
         "visible": false
       }
