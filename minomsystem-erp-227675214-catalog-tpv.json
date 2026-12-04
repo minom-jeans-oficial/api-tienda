@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T14:23:03.800Z",
-  "timestamp_ms": 1796394271808,
+  "generated_at": "2026-12-04T14:38:17.824Z",
+  "timestamp_ms": 1796395231527,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -12425,7 +12425,7 @@
       "ageGroup": "Teens",
       "sizes": "Surtido,34,36,38,40,42,44,46",
       "colors": "Surtido",
-      "image": "",
+      "image": "https://drive.google.com/thumbnail?id=1Nsol4DpV2wu8iRPYvZpVYIcGwGoMp4y8&sz=s600-rw",
       "variations": [
         {
           "variation_id": "SHOR7822-Surtido-Surtido-MINOM OFICIAL",
@@ -12496,21 +12496,21 @@
       "ageGroup": "Teens",
       "sizes": "Surtido,34,36,38,40,42,44",
       "colors": "Surtido",
-      "image": "",
+      "image": "https://drive.google.com/thumbnail?id=1ASQxpb5p2rXpoUWsfJsPuSBGd9PvjU4h&sz=s600-rw",
       "variations": [
         {
           "variation_id": "SHOR3276-Surtido-Surtido-MINOM OFICIAL",
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 0
+          "stock": 350
         },
         {
           "variation_id": "SHOR3276-Surtido-Surtido-MINOM ARGERICH",
           "store_id": "MINOM ARGERICH",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 0
+          "stock": 350
         }
       ],
       "prices": [
@@ -12541,6 +12541,77 @@
           "variedad": "Curva",
           "precio": 15000,
           "precio_unitario": 15000,
+          "cantidad_minima": 6,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-04T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "POLL8526",
+      "sku": "Poll013",
+      "secondarySku": "Poll013",
+      "model": "azul Bordado",
+      "name": "azul Bordado",
+      "price": 19000,
+      "minor_surcharge": 0,
+      "category": "Pollera",
+      "categoryName": "Pollera",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Rigido",
+      "ageGroup": "Teens",
+      "sizes": "Surtido,34,36,38,40,42,44",
+      "colors": "Surtido",
+      "image": "",
+      "variations": [
+        {
+          "variation_id": "POLL8526-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 350
+        },
+        {
+          "variation_id": "POLL8526-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 350
+        }
+      ],
+      "prices": [
+        {
+          "id": "POLL8526-Mayor",
+          "variedad_id": "POLL8526-Mayor",
+          "nombre": "Mayor",
+          "variedad": "Mayor",
+          "precio": 19000,
+          "precio_unitario": 19000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "POLL8526-Menor",
+          "variedad_id": "POLL8526-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 24000,
+          "precio_unitario": 24000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "POLL8526-Curva",
+          "variedad_id": "POLL8526-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 17000,
+          "precio_unitario": 17000,
           "cantidad_minima": 6,
           "visible": false
         }
@@ -18038,6 +18109,38 @@
         "variedad": "Curva",
         "precio": 15000,
         "precio_unitario": 15000,
+        "cantidad_minima": 6,
+        "visible": false
+      }
+    ],
+    "POLL8526": [
+      {
+        "id": "POLL8526-Mayor",
+        "variedad_id": "POLL8526-Mayor",
+        "nombre": "Mayor",
+        "variedad": "Mayor",
+        "precio": 19000,
+        "precio_unitario": 19000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "POLL8526-Menor",
+        "variedad_id": "POLL8526-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 24000,
+        "precio_unitario": 24000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "POLL8526-Curva",
+        "variedad_id": "POLL8526-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 17000,
+        "precio_unitario": 17000,
         "cantidad_minima": 6,
         "visible": false
       }
