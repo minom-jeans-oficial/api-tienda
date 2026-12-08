@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T13:07:57.230Z",
-  "timestamp_ms": 1796735382005,
+  "generated_at": "2026-12-08T13:23:04.365Z",
+  "timestamp_ms": 1796736260886,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -7134,7 +7134,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 28
+          "stock": 27
         },
         {
           "variation_id": "SHOR1716-Surtido-Surtido-MINOM ARGERICH",
@@ -8270,7 +8270,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 208
+          "stock": 207
         },
         {
           "variation_id": "SHOR8812-Surtido-Surtido-MINOM ARGERICH",
@@ -12567,7 +12567,7 @@
       "ageGroup": "Teens",
       "sizes": "Surtido,34,36,38,40,42,44",
       "colors": "Surtido",
-      "image": "",
+      "image": "https://drive.google.com/thumbnail?id=1Lrdsar6OJAi96nHuo4YKpR5OLA6FJuq1&sz=s600-rw",
       "variations": [
         {
           "variation_id": "POLL8526-Surtido-Surtido-MINOM OFICIAL",
@@ -12617,6 +12617,148 @@
         }
       ],
       "lastUpdate": "2026-12-04T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "POLL2907",
+      "sku": "Poll014",
+      "secondarySku": "Poll014",
+      "model": "kamo",
+      "name": "kamo",
+      "price": 18000,
+      "minor_surcharge": 0,
+      "category": "Pollera",
+      "categoryName": "Pollera",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "",
+      "ageGroup": "Teens",
+      "sizes": "Surtido,34,36,38,40,42,44",
+      "colors": "Surtido",
+      "image": "https://drive.google.com/thumbnail?id=1zGs-jPsSANt9eE5jYmJ3OsqEeYU6BpjU&sz=s600-rw",
+      "variations": [
+        {
+          "variation_id": "POLL2907-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 350
+        },
+        {
+          "variation_id": "POLL2907-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 350
+        }
+      ],
+      "prices": [
+        {
+          "id": "POLL2907-Mayor",
+          "variedad_id": "POLL2907-Mayor",
+          "nombre": "Mayor",
+          "variedad": "Mayor",
+          "precio": 18000,
+          "precio_unitario": 18000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "POLL2907-Menor",
+          "variedad_id": "POLL2907-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 23000,
+          "precio_unitario": 23000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "POLL2907-Curva",
+          "variedad_id": "POLL2907-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 16000,
+          "precio_unitario": 16000,
+          "cantidad_minima": 6,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-08T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "WIDE7854",
+      "sku": "Wide027",
+      "secondarySku": "Wide027",
+      "model": "Negro T/Bajo T/Alto",
+      "name": "Negro T/Bajo T/Alto",
+      "price": 24000,
+      "minor_surcharge": 0,
+      "category": "Wide Leg",
+      "categoryName": "Wide Leg",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Rigido",
+      "ageGroup": "Teens",
+      "sizes": "Surtido,34,36,38,40,42,44,46",
+      "colors": "Surtido",
+      "image": "https://drive.google.com/thumbnail?id=1-MSVIlXsNJOg25_60OUl0RwYvwwrlrf4&sz=s600-rw",
+      "variations": [
+        {
+          "variation_id": "WIDE7854-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 500
+        },
+        {
+          "variation_id": "WIDE7854-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 500
+        }
+      ],
+      "prices": [
+        {
+          "id": "WIDE7854-Mayor",
+          "variedad_id": "WIDE7854-Mayor",
+          "nombre": "Mayor",
+          "variedad": "Mayor",
+          "precio": 24000,
+          "precio_unitario": 24000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "WIDE7854-Menor",
+          "variedad_id": "WIDE7854-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 29000,
+          "precio_unitario": 29000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "WIDE7854-Curva",
+          "variedad_id": "WIDE7854-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 22000,
+          "precio_unitario": 22000,
+          "cantidad_minima": 7,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-08T03:00:00.000Z",
       "fecha_creacion": ""
     }
   ],
@@ -18142,6 +18284,70 @@
         "precio": 17000,
         "precio_unitario": 17000,
         "cantidad_minima": 6,
+        "visible": false
+      }
+    ],
+    "POLL2907": [
+      {
+        "id": "POLL2907-Mayor",
+        "variedad_id": "POLL2907-Mayor",
+        "nombre": "Mayor",
+        "variedad": "Mayor",
+        "precio": 18000,
+        "precio_unitario": 18000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "POLL2907-Menor",
+        "variedad_id": "POLL2907-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 23000,
+        "precio_unitario": 23000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "POLL2907-Curva",
+        "variedad_id": "POLL2907-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 16000,
+        "precio_unitario": 16000,
+        "cantidad_minima": 6,
+        "visible": false
+      }
+    ],
+    "WIDE7854": [
+      {
+        "id": "WIDE7854-Mayor",
+        "variedad_id": "WIDE7854-Mayor",
+        "nombre": "Mayor",
+        "variedad": "Mayor",
+        "precio": 24000,
+        "precio_unitario": 24000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "WIDE7854-Menor",
+        "variedad_id": "WIDE7854-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 29000,
+        "precio_unitario": 29000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "WIDE7854-Curva",
+        "variedad_id": "WIDE7854-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 22000,
+        "precio_unitario": 22000,
+        "cantidad_minima": 7,
         "visible": false
       }
     ]
