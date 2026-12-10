@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T15:23:00.919Z",
-  "timestamp_ms": 1796916247442,
+  "generated_at": "2026-12-10T15:37:54.544Z",
+  "timestamp_ms": 1796917179848,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -931,7 +931,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 375
+          "stock": 374
         },
         {
           "variation_id": "BERM4987-Surtido-Surtido-MINOM ARGERICH",
@@ -1499,7 +1499,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 157
+          "stock": 155
         },
         {
           "variation_id": "CINT4721-Surtido-Surtido-MINOM ARGERICH",
@@ -4649,7 +4649,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 206
+          "stock": 205
         },
         {
           "variation_id": "PANT5614-Surtido-Surtido-MINOM ARGERICH",
@@ -9063,7 +9063,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 167
+          "stock": 166
         },
         {
           "variation_id": "SHOR6335-Surtido-Surtido-MINOM ARGERICH",
@@ -9276,7 +9276,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 232
+          "stock": 231
         },
         {
           "variation_id": "SHOR3447-Surtido-Surtido-MINOM ARGERICH",
@@ -11102,7 +11102,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 206
+          "stock": 205
         },
         {
           "variation_id": "WIDE8608-Surtido-Surtido-MINOM ARGERICH",
@@ -12219,7 +12219,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 217
+          "stock": 216
         },
         {
           "variation_id": "SHOR8106-Surtido-Surtido-MINOM ARGERICH",
@@ -12432,7 +12432,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 290
+          "stock": 289
         },
         {
           "variation_id": "SHOR7822-Surtido-Surtido-MINOM ARGERICH",
@@ -12759,6 +12759,412 @@
         }
       ],
       "lastUpdate": "2026-12-08T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "WIDE8493",
+      "sku": "Wide028",
+      "secondarySku": "Wide028",
+      "model": "Azul Tiro Alto",
+      "name": "Azul Tiro Alto",
+      "price": 25000,
+      "minor_surcharge": 0,
+      "category": "Wide Leg",
+      "categoryName": "Wide Leg",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Rigido",
+      "ageGroup": "Teens",
+      "sizes": "Surtido,34,36,38,40,42,44",
+      "colors": "Surtido",
+      "image": "https://drive.google.com/thumbnail?id=1x9r6FQbEIV516fBlE616OUKKRdPRhYr4&sz=s600-rw",
+      "variations": [
+        {
+          "variation_id": "WIDE8493-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 350
+        },
+        {
+          "variation_id": "WIDE8493-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 350
+        }
+      ],
+      "prices": [
+        {
+          "id": "WIDE8493-Mayor",
+          "variedad_id": "WIDE8493-Mayor",
+          "nombre": "Mayor",
+          "variedad": "Mayor",
+          "precio": 25000,
+          "precio_unitario": 25000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "WIDE8493-Menor",
+          "variedad_id": "WIDE8493-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 30000,
+          "precio_unitario": 30000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "WIDE8493-Curva",
+          "variedad_id": "WIDE8493-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 23000,
+          "precio_unitario": 23000,
+          "cantidad_minima": 6,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-10T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "WIDE9767",
+      "sku": "Wide029",
+      "secondarySku": "Wide029",
+      "model": "Brillos Dos Botones",
+      "name": "Brillos Dos Botones",
+      "price": 30000,
+      "minor_surcharge": 0,
+      "category": "Wide Leg",
+      "categoryName": "Wide Leg",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Rigido",
+      "ageGroup": "Teens",
+      "sizes": "Surtido,34,36,38,40,42,44",
+      "colors": "Surtido",
+      "image": "https://drive.google.com/thumbnail?id=1K9Fcq6wQl1aU_hZlovHKYOqA-UGdUNh-&sz=s600-rw",
+      "variations": [
+        {
+          "variation_id": "WIDE9767-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 200
+        },
+        {
+          "variation_id": "WIDE9767-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 200
+        }
+      ],
+      "prices": [
+        {
+          "id": "WIDE9767-Mayor",
+          "variedad_id": "WIDE9767-Mayor",
+          "nombre": "Mayor",
+          "variedad": "Mayor",
+          "precio": 30000,
+          "precio_unitario": 30000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "WIDE9767-Menor",
+          "variedad_id": "WIDE9767-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 35000,
+          "precio_unitario": 35000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "WIDE9767-Curva",
+          "variedad_id": "WIDE9767-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 28000,
+          "precio_unitario": 28000,
+          "cantidad_minima": 6,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-10T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "POLL4141",
+      "sku": "Poll015",
+      "secondarySku": "Poll015",
+      "model": "Brillos Kamo",
+      "name": "Brillos Kamo",
+      "price": 21000,
+      "minor_surcharge": 0,
+      "category": "Pollera",
+      "categoryName": "Pollera",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Rigido",
+      "ageGroup": "Teens",
+      "sizes": "Surtido,34,36,38,40,42,44",
+      "colors": "Surtido",
+      "image": "https://drive.google.com/thumbnail?id=1d9JmfT70th9qXRpopbGa7KZGcGoNTx_x&sz=s600-rw",
+      "variations": [
+        {
+          "variation_id": "POLL4141-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 200
+        },
+        {
+          "variation_id": "POLL4141-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 200
+        }
+      ],
+      "prices": [
+        {
+          "id": "POLL4141-Mayor",
+          "variedad_id": "POLL4141-Mayor",
+          "nombre": "Mayor",
+          "variedad": "Mayor",
+          "precio": 21000,
+          "precio_unitario": 21000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "POLL4141-Menor",
+          "variedad_id": "POLL4141-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 26000,
+          "precio_unitario": 26000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "POLL4141-Curva",
+          "variedad_id": "POLL4141-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 19000,
+          "precio_unitario": 19000,
+          "cantidad_minima": 6,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-10T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "SHOR6527",
+      "sku": "Shor040",
+      "secondarySku": "Shor040",
+      "model": "Brillo Deflecado",
+      "name": "Brillo Deflecado",
+      "price": 21000,
+      "minor_surcharge": 0,
+      "category": "Short",
+      "categoryName": "Short",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Rigido",
+      "ageGroup": "Teens",
+      "sizes": "Surtido,34,36,38,40,42",
+      "colors": "Surtido",
+      "image": "https://drive.google.com/thumbnail?id=1r3XVT97gfRwN41DtinhtXtXftJXSKFvL&sz=s600-rw",
+      "variations": [
+        {
+          "variation_id": "SHOR6527-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 200
+        },
+        {
+          "variation_id": "SHOR6527-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 200
+        }
+      ],
+      "prices": [
+        {
+          "id": "SHOR6527-Mayor",
+          "variedad_id": "SHOR6527-Mayor",
+          "nombre": "Mayor",
+          "variedad": "Mayor",
+          "precio": 21000,
+          "precio_unitario": 21000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "SHOR6527-Menor",
+          "variedad_id": "SHOR6527-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 26000,
+          "precio_unitario": 26000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "SHOR6527-Curva",
+          "variedad_id": "SHOR6527-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 19000,
+          "precio_unitario": 19000,
+          "cantidad_minima": 5,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-10T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "BERM8853",
+      "sku": "Berm017",
+      "secondarySku": "Berm017",
+      "model": "Brillos Bolsillo Cuadrado",
+      "name": "Brillos Bolsillo Cuadrado",
+      "price": 30000,
+      "minor_surcharge": 0,
+      "category": "Bermuda",
+      "categoryName": "Bermuda",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Rigido",
+      "ageGroup": "Teens",
+      "sizes": "Surtido,34,36,38,40,42,44,46",
+      "colors": "Surtido",
+      "image": "https://drive.google.com/thumbnail?id=18fJJ4SdSK6D135Rijd5yc3ztwAq7sCAF&sz=s600-rw",
+      "variations": [
+        {
+          "variation_id": "BERM8853-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 200
+        },
+        {
+          "variation_id": "BERM8853-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 200
+        }
+      ],
+      "prices": [
+        {
+          "id": "BERM8853-Mayor",
+          "variedad_id": "BERM8853-Mayor",
+          "nombre": "Mayor",
+          "variedad": "Mayor",
+          "precio": 30000,
+          "precio_unitario": 30000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "BERM8853-Menor",
+          "variedad_id": "BERM8853-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 35000,
+          "precio_unitario": 35000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "BERM8853-Curva",
+          "variedad_id": "BERM8853-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 28000,
+          "precio_unitario": 28000,
+          "cantidad_minima": 7,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-10T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "TOP2780",
+      "sku": "Top007",
+      "secondarySku": "Top007",
+      "model": "Varios Colores",
+      "name": "Varios Colores",
+      "price": 15000,
+      "minor_surcharge": 0,
+      "category": "Top",
+      "categoryName": "Top",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Rigido",
+      "ageGroup": "Teens",
+      "sizes": "Surtido",
+      "colors": "Surtido",
+      "image": "https://drive.google.com/thumbnail?id=11h5QUp3ZuHij5cjyFvXkGHzrEGy-7iwF&sz=s600-rw",
+      "variations": [
+        {
+          "variation_id": "TOP2780-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 200
+        },
+        {
+          "variation_id": "TOP2780-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 200
+        }
+      ],
+      "prices": [
+        {
+          "id": "TOP2780-Mayor",
+          "variedad_id": "TOP2780-Mayor",
+          "nombre": "Mayor",
+          "variedad": "Mayor",
+          "precio": 15000,
+          "precio_unitario": 15000,
+          "cantidad_minima": 1,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-10T03:00:00.000Z",
       "fecha_creacion": ""
     }
   ],
@@ -18348,6 +18754,178 @@
         "precio": 22000,
         "precio_unitario": 22000,
         "cantidad_minima": 7,
+        "visible": false
+      }
+    ],
+    "WIDE8493": [
+      {
+        "id": "WIDE8493-Mayor",
+        "variedad_id": "WIDE8493-Mayor",
+        "nombre": "Mayor",
+        "variedad": "Mayor",
+        "precio": 25000,
+        "precio_unitario": 25000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "WIDE8493-Menor",
+        "variedad_id": "WIDE8493-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 30000,
+        "precio_unitario": 30000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "WIDE8493-Curva",
+        "variedad_id": "WIDE8493-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 23000,
+        "precio_unitario": 23000,
+        "cantidad_minima": 6,
+        "visible": false
+      }
+    ],
+    "WIDE9767": [
+      {
+        "id": "WIDE9767-Mayor",
+        "variedad_id": "WIDE9767-Mayor",
+        "nombre": "Mayor",
+        "variedad": "Mayor",
+        "precio": 30000,
+        "precio_unitario": 30000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "WIDE9767-Menor",
+        "variedad_id": "WIDE9767-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 35000,
+        "precio_unitario": 35000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "WIDE9767-Curva",
+        "variedad_id": "WIDE9767-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 28000,
+        "precio_unitario": 28000,
+        "cantidad_minima": 6,
+        "visible": false
+      }
+    ],
+    "POLL4141": [
+      {
+        "id": "POLL4141-Mayor",
+        "variedad_id": "POLL4141-Mayor",
+        "nombre": "Mayor",
+        "variedad": "Mayor",
+        "precio": 21000,
+        "precio_unitario": 21000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "POLL4141-Menor",
+        "variedad_id": "POLL4141-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 26000,
+        "precio_unitario": 26000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "POLL4141-Curva",
+        "variedad_id": "POLL4141-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 19000,
+        "precio_unitario": 19000,
+        "cantidad_minima": 6,
+        "visible": false
+      }
+    ],
+    "SHOR6527": [
+      {
+        "id": "SHOR6527-Mayor",
+        "variedad_id": "SHOR6527-Mayor",
+        "nombre": "Mayor",
+        "variedad": "Mayor",
+        "precio": 21000,
+        "precio_unitario": 21000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "SHOR6527-Menor",
+        "variedad_id": "SHOR6527-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 26000,
+        "precio_unitario": 26000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "SHOR6527-Curva",
+        "variedad_id": "SHOR6527-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 19000,
+        "precio_unitario": 19000,
+        "cantidad_minima": 5,
+        "visible": false
+      }
+    ],
+    "BERM8853": [
+      {
+        "id": "BERM8853-Mayor",
+        "variedad_id": "BERM8853-Mayor",
+        "nombre": "Mayor",
+        "variedad": "Mayor",
+        "precio": 30000,
+        "precio_unitario": 30000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "BERM8853-Menor",
+        "variedad_id": "BERM8853-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 35000,
+        "precio_unitario": 35000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "BERM8853-Curva",
+        "variedad_id": "BERM8853-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 28000,
+        "precio_unitario": 28000,
+        "cantidad_minima": 7,
+        "visible": false
+      }
+    ],
+    "TOP2780": [
+      {
+        "id": "TOP2780-Mayor",
+        "variedad_id": "TOP2780-Mayor",
+        "nombre": "Mayor",
+        "variedad": "Mayor",
+        "precio": 15000,
+        "precio_unitario": 15000,
+        "cantidad_minima": 1,
         "visible": false
       }
     ]
