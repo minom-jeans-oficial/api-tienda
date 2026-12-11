@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T18:22:54.059Z",
-  "timestamp_ms": 1797013481200,
+  "generated_at": "2026-12-11T18:37:54.621Z",
+  "timestamp_ms": 1797014348192,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -1998,7 +1998,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 152
+          "stock": 151
         },
         {
           "variation_id": "OFER8592-Surtido-Surtido-MINOM ARGERICH",
@@ -8128,7 +8128,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 239
+          "stock": 238
         },
         {
           "variation_id": "SHOR7133-Surtido-Surtido-MINOM ARGERICH",
@@ -10270,7 +10270,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 184
+          "stock": 183
         },
         {
           "variation_id": "POLL5281-Surtido-Surtido-MINOM ARGERICH",
@@ -10341,7 +10341,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 232
+          "stock": 231
         },
         {
           "variation_id": "OFER9718-Surtido-Surtido-MINOM ARGERICH",
@@ -11884,7 +11884,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 228
+          "stock": 227
         },
         {
           "variation_id": "OFER2647-Surtido-Surtido-MINOM ARGERICH",
@@ -12148,7 +12148,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 385
+          "stock": 384
         },
         {
           "variation_id": "WIDE5679-Surtido-Surtido-MINOM ARGERICH",
@@ -13165,6 +13165,77 @@
         }
       ],
       "lastUpdate": "2026-12-10T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "BERM4995",
+      "sku": "Berm018",
+      "secondarySku": "Berm018",
+      "model": "Print Varios colores",
+      "name": "Print Varios colores",
+      "price": 20000,
+      "minor_surcharge": 0,
+      "category": "Bermuda",
+      "categoryName": "Bermuda",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Rigido",
+      "ageGroup": "Teens",
+      "sizes": "Surtido,34,36,38,40,42,44",
+      "colors": "Surtido",
+      "image": "",
+      "variations": [
+        {
+          "variation_id": "BERM4995-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 300
+        },
+        {
+          "variation_id": "BERM4995-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 300
+        }
+      ],
+      "prices": [
+        {
+          "id": "BERM4995-Mayor",
+          "variedad_id": "BERM4995-Mayor",
+          "nombre": "Mayor",
+          "variedad": "Mayor",
+          "precio": 20000,
+          "precio_unitario": 20000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "BERM4995-Menor",
+          "variedad_id": "BERM4995-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 25000,
+          "precio_unitario": 25000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "BERM4995-Curva",
+          "variedad_id": "BERM4995-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 18000,
+          "precio_unitario": 18000,
+          "cantidad_minima": 6,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-11T03:00:00.000Z",
       "fecha_creacion": ""
     }
   ],
@@ -18926,6 +18997,38 @@
         "precio": 15000,
         "precio_unitario": 15000,
         "cantidad_minima": 1,
+        "visible": false
+      }
+    ],
+    "BERM4995": [
+      {
+        "id": "BERM4995-Mayor",
+        "variedad_id": "BERM4995-Mayor",
+        "nombre": "Mayor",
+        "variedad": "Mayor",
+        "precio": 20000,
+        "precio_unitario": 20000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "BERM4995-Menor",
+        "variedad_id": "BERM4995-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 25000,
+        "precio_unitario": 25000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "BERM4995-Curva",
+        "variedad_id": "BERM4995-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 18000,
+        "precio_unitario": 18000,
+        "cantidad_minima": 6,
         "visible": false
       }
     ]
