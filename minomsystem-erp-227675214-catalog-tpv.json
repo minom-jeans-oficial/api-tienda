@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T19:37:54.606Z",
-  "timestamp_ms": 1797018038944,
+  "generated_at": "2026-12-11T19:52:59.375Z",
+  "timestamp_ms": 1797018894879,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -7844,7 +7844,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 182
+          "stock": 181
         },
         {
           "variation_id": "SHOR5970-Surtido-Surtido-MINOM ARGERICH",
@@ -9205,7 +9205,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 274
+          "stock": 273
         },
         {
           "variation_id": "SHOR2304-Surtido-Surtido-MINOM ARGERICH",
@@ -13186,14 +13186,14 @@
       "ageGroup": "Teens",
       "sizes": "Surtido,34,36,38,40,42,44",
       "colors": "Surtido",
-      "image": "",
+      "image": "https://drive.google.com/thumbnail?id=1-EcHe5Lsd9GOiyPAl73hULrPNgNtwNXD&sz=s600-rw",
       "variations": [
         {
           "variation_id": "BERM4995-Surtido-Surtido-MINOM OFICIAL",
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 300
+          "stock": 299
         },
         {
           "variation_id": "BERM4995-Surtido-Surtido-MINOM ARGERICH",
@@ -13232,6 +13232,128 @@
           "precio": 18000,
           "precio_unitario": 18000,
           "cantidad_minima": 6,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-11T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "SHOR4495",
+      "sku": "Shor041",
+      "secondarySku": "Shor041",
+      "model": "Deflecado Tiro Alto",
+      "name": "Deflecado Tiro Alto",
+      "price": 17000,
+      "minor_surcharge": 0,
+      "category": "Short",
+      "categoryName": "Short",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Rigido",
+      "ageGroup": "Teens",
+      "sizes": "Surtido,34,36,38,40,42,44",
+      "colors": "Surtido",
+      "image": "",
+      "variations": [
+        {
+          "variation_id": "SHOR4495-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 200
+        },
+        {
+          "variation_id": "SHOR4495-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 200
+        }
+      ],
+      "prices": [
+        {
+          "id": "SHOR4495-Mayor",
+          "variedad_id": "SHOR4495-Mayor",
+          "nombre": "Mayor",
+          "variedad": "Mayor",
+          "precio": 17000,
+          "precio_unitario": 17000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "SHOR4495-Menor",
+          "variedad_id": "SHOR4495-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 22000,
+          "precio_unitario": 22000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "SHOR4495-Curva",
+          "variedad_id": "SHOR4495-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 15000,
+          "precio_unitario": 15000,
+          "cantidad_minima": 6,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-11T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "TOP5804",
+      "sku": "Top008",
+      "secondarySku": "Top008",
+      "model": "varios colores",
+      "name": "varios colores",
+      "price": 10000,
+      "minor_surcharge": 0,
+      "category": "Top",
+      "categoryName": "Top",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Elastizado",
+      "ageGroup": "Teens",
+      "sizes": "Surtido,34,36",
+      "colors": "Surtido",
+      "image": "",
+      "variations": [
+        {
+          "variation_id": "TOP5804-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 200
+        },
+        {
+          "variation_id": "TOP5804-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 200
+        }
+      ],
+      "prices": [
+        {
+          "id": "TOP5804-Mayor",
+          "variedad_id": "TOP5804-Mayor",
+          "nombre": "Mayor",
+          "variedad": "Mayor",
+          "precio": 10000,
+          "precio_unitario": 10000,
+          "cantidad_minima": 1,
           "visible": false
         }
       ],
@@ -19029,6 +19151,50 @@
         "precio": 18000,
         "precio_unitario": 18000,
         "cantidad_minima": 6,
+        "visible": false
+      }
+    ],
+    "SHOR4495": [
+      {
+        "id": "SHOR4495-Mayor",
+        "variedad_id": "SHOR4495-Mayor",
+        "nombre": "Mayor",
+        "variedad": "Mayor",
+        "precio": 17000,
+        "precio_unitario": 17000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "SHOR4495-Menor",
+        "variedad_id": "SHOR4495-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 22000,
+        "precio_unitario": 22000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "SHOR4495-Curva",
+        "variedad_id": "SHOR4495-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 15000,
+        "precio_unitario": 15000,
+        "cantidad_minima": 6,
+        "visible": false
+      }
+    ],
+    "TOP5804": [
+      {
+        "id": "TOP5804-Mayor",
+        "variedad_id": "TOP5804-Mayor",
+        "nombre": "Mayor",
+        "variedad": "Mayor",
+        "precio": 10000,
+        "precio_unitario": 10000,
+        "cantidad_minima": 1,
         "visible": false
       }
     ]
