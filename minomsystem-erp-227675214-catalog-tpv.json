@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T15:23:06.099Z",
-  "timestamp_ms": 1797348298688,
+  "generated_at": "2026-12-15T15:37:56.387Z",
+  "timestamp_ms": 1797349155394,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -2746,7 +2746,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": -1
+          "stock": -2
         }
       ],
       "prices": [
@@ -6779,7 +6779,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 161
+          "stock": 159
         },
         {
           "variation_id": "POLL3404-Surtido-Surtido-MINOM ARGERICH",
@@ -9915,7 +9915,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 138
+          "stock": 137
         },
         {
           "variation_id": "BERM4398-Surtido-Surtido-MINOM ARGERICH",
@@ -10605,7 +10605,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 213
+          "stock": 212
         },
         {
           "variation_id": "POLL8376-Surtido-Surtido-MINOM ARGERICH",
@@ -11884,7 +11884,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 210
+          "stock": 209
         },
         {
           "variation_id": "OFER2647-Surtido-Surtido-MINOM ARGERICH",
@@ -11935,7 +11935,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 296
+          "stock": 295
         },
         {
           "variation_id": "BAGG7841-Surtido-Surtido-MINOM ARGERICH",
@@ -12219,7 +12219,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 171
+          "stock": 170
         },
         {
           "variation_id": "SHOR8106-Surtido-Surtido-MINOM ARGERICH",
@@ -12432,7 +12432,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 237
+          "stock": 236
         },
         {
           "variation_id": "SHOR7822-Surtido-Surtido-MINOM ARGERICH",
@@ -13585,8 +13585,8 @@
     "TIPO_REGISTRO_PRODUCTO": "PRODUCTO SIMPLE",
     "TIPO_REGISTRO_PRECIO": "PRECIO VARIABLE",
     "EXCLUIR_SURTIDOS_VARIANTES": true,
-    "DOLAR_BLUE_VENTA": "1680",
-    "DOLAR_BLUE_COMPRA": "1700",
+    "DOLAR_BLUE_VENTA": "1685",
+    "DOLAR_BLUE_COMPRA": "1705",
     "CLAVE_FILESTACK": "Auk3AeOUQ8GjiLOL1WBvkz",
     "SIN_IMAGEN": "BD_CONFIGURACION_GENERAL_Images/Skypia Underwear.SIN_IMAGEN.031857.png",
     "LIMITE_IMAGENES_PRODUCTO": 10,
