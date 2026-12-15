@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T06:44:14.735Z",
-  "generation_ms": 12431,
-  "store_mode": "MULTI_VARIEDAD",
+  "generated_at": "2026-12-15T06:44:08.199Z",
+  "generation_ms": 7429,
+  "store_mode": "MENOR_WEB_MAYOR_WA",
   "total_products": 188,
   "skipped_no_publicar": 0,
   "build_errors": 0,
-  "feed_hash": "6040e3bbd6aa4eeb22f83f9b2db461b5",
+  "feed_hash": "93bef497ab8dd5ef7dda5cdc80f2c556",
   "products": [
     {
       "sku": "BAGG3524",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Baggy - Azul",
       "short_description": "Baggy de Mujer modelo Azul en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -133,13 +133,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "d5c787ca63320e0f9d1fb30ffb15ffac"
+      "data_hash": "1212683c1eab5b51924d124dd1fc498b"
     },
     {
       "sku": "BAGG4042",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Baggy - Con recorte",
       "short_description": "Baggy de Mujer modelo Con recorte en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -161,7 +161,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 236,
+      "stock": 235,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -260,13 +260,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "6e9345e0f07a8369b7b9603a4388d327"
+      "data_hash": "a8537e98d6d9fef5ed9d60525dd8a2ae"
     },
     {
       "sku": "BAGG7931",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Baggy - camuflado",
       "short_description": "Baggy de Mujer modelo camuflado en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -387,13 +387,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "697a139f003999bed7b970f47f8b0be4"
+      "data_hash": "c4cd924ecd2190a1867337f3e23762cf"
     },
     {
       "sku": "BERM1844",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Bermuda - rigido clasica celeste/azul",
       "short_description": "Bermuda de Mujer modelo rigido clasica celeste/azul en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -527,13 +527,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "2afb9ee402a858b6e4a600c6f0bbff47"
+      "data_hash": "d50fe35166194701df571e47e68845c4"
     },
     {
       "sku": "BERM3599",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Bermuda - Estampado beige",
       "short_description": "Bermuda de Mujer modelo Estampado beige en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -555,7 +555,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 211,
+      "stock": 210,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -667,13 +667,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "cf7e6be5948fcd69dd9f109f24355c8d"
+      "data_hash": "ac51aa996c373b7c2da173e59507bbb3"
     },
     {
       "sku": "BERM3677",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Bermuda - Camuflado V",
       "short_description": "Bermuda de Mujer modelo Camuflado V en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -794,13 +794,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "327faa2135ea3d753c014a3aab67843a"
+      "data_hash": "53f10f7e23e0ad97ce4bde52aa6adb63"
     },
     {
       "sku": "BERM4987",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Bermuda - Elastizado",
       "short_description": "Bermuda de Mujer modelo Elastizado en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -820,7 +820,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 374,
+      "stock": 373,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -919,13 +919,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "f7701f815dd424b1f5e9ecff3a7129fe"
+      "data_hash": "c65549f53f8aa8a8175a444b140ba365"
     },
     {
       "sku": "BERM5525",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Bermuda - Blanco",
       "short_description": "Bermuda de Mujer modelo Blanco en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -947,7 +947,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 281,
+      "stock": 280,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -1046,13 +1046,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "896c8eec40bfcc4b6648f0bfdb684764"
+      "data_hash": "a6a6cb713031d5b8f7511f78eeccdd5c"
     },
     {
       "sku": "BERM7459",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Bermuda - Oxido bagy",
       "short_description": "Bermuda de Mujer modelo Oxido bagy en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -1186,13 +1186,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "81c0522b083334fde2f48162dda7203c"
+      "data_hash": "88be5fd4b6222ecb548bdbc3b002f72c"
     },
     {
       "sku": "BERM8322",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Bermuda - Deflecado",
       "short_description": "Bermuda de Mujer modelo Deflecado en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -1214,7 +1214,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 331,
+      "stock": 330,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -1326,13 +1326,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "40a5eff12e35e474fd7c12204eb67e50"
+      "data_hash": "9a5f8289bcb433100ee265e96a6ab778"
     },
     {
       "sku": "BERM8703",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Bermuda - Camuflado rosa",
       "short_description": "Bermuda de Mujer modelo Camuflado rosa en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -1453,13 +1453,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "640fbe57746e00e06fe81fba2b3923a1"
+      "data_hash": "cbdcb4698c516a546e90d2fdbe2b16ed"
     },
     {
       "sku": "CAMP1837",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Campera - Campera varios",
       "short_description": "Campera de Mujer modelo Campera varios en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> INVIERNO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -1501,13 +1501,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "6affe9ebbefbddb5fc416854f7457848"
+      "data_hash": "a13756a0f2321de87a7561b2445fe051"
     },
     {
       "sku": "CINT1686",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Cinturon - Varios 2",
       "short_description": "Cinturon de Mujer modelo Varios 2 en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -1549,13 +1549,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "4cc3f0d3e58eb79213dad9732a7fae08"
+      "data_hash": "487dccb5eb1eea251e921dadd7afd808"
     },
     {
       "sku": "CINT4155",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Cinturon - Varios 1",
       "short_description": "Cinturon de Mujer modelo Varios 1 en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -1575,7 +1575,7 @@
       },
       "regular_price": "20000.00",
       "sale_price": "",
-      "stock": 238,
+      "stock": 237,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -1595,13 +1595,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "7ed52eece7b1920ee71e53b121ab7f13"
+      "data_hash": "424ba886afa192266e9b82184049d6e3"
     },
     {
       "sku": "CINT4721",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Cinturon - Varios",
       "short_description": "Cinturon de Mujer modelo Varios en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -1623,7 +1623,7 @@
       },
       "regular_price": "17000.00",
       "sale_price": "",
-      "stock": 126,
+      "stock": 117,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -1643,13 +1643,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "ff4b65c0f8fbbe298f1295af63849bd0"
+      "data_hash": "ea2c7e9e230e9d1d13ca51b6c23cb448"
     },
     {
       "sku": "CINT6072",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Cinturon - Varios 3",
       "short_description": "Cinturon de Mujer modelo Varios 3 en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -1691,13 +1691,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "4e81e8871dbcf4fd4fbbb2dbc79fa389"
+      "data_hash": "7b3bfb40b570b5757c1b43119b706535"
     },
     {
       "sku": "OFER1513",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Oferta - Brillos",
       "short_description": "Oferta de Mujer modelo Brillos en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -1739,13 +1739,13 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "657858d669d5791994be297e14c105ba"
+      "data_hash": "86f83370f3357c7440588c3a5e0e6730"
     },
     {
       "sku": "OFER1572",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Oferta - PANT",
       "short_description": "Oferta de Mujer modelo PANT en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -1787,13 +1787,13 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "b19fa6de935592870a6396e07240ba9c"
+      "data_hash": "cb8c77c2130b709757e6f1960abea14e"
     },
     {
       "sku": "OFER2424",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Oferta - Todos",
       "short_description": "Oferta de Mujer modelo Todos en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Elastizado</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -1835,13 +1835,13 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "478bf3c677735b84130eb921748c437e"
+      "data_hash": "2475988d46a22f525ff7a53833fee4b5"
     },
     {
       "sku": "OFER2503",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Oferta - Pantalon",
       "short_description": "Oferta de Mujer modelo Pantalon en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -1883,13 +1883,13 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "b3deaa57ee8d46c142062195b7ca757e"
+      "data_hash": "84a6203095440276235072aad0c23ce6"
     },
     {
       "sku": "OFER2577",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Oferta - Variosss",
       "short_description": "Oferta de Mujer modelo Variosss en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Elastizado</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -1931,13 +1931,13 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "290af30aaae25a1772c5d2fe58cdd8f1"
+      "data_hash": "e08c195227cc156d773bd2850b474751"
     },
     {
       "sku": "OFER6488",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Oferta - Ofertas",
       "short_description": "Oferta de Mujer modelo Ofertas en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -1959,7 +1959,7 @@
       },
       "regular_price": "25000.00",
       "sale_price": "",
-      "stock": 69,
+      "stock": 63,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -1979,13 +1979,13 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "f42f79f15d7ff5e50a1acb7a0bff81fe"
+      "data_hash": "f9123f8808bda6f8a50465ec4f85cda2"
     },
     {
       "sku": "OFER6855",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Oferta - Variado",
       "short_description": "Oferta de Mujer modelo Variado en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -2027,13 +2027,13 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "a3af1b31ebcd3b9043708e92f535d7a3"
+      "data_hash": "4bcf2d48ef45388cb0366dd0f28dcacf"
     },
     {
       "sku": "OFER8592",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Oferta - Varios",
       "short_description": "Oferta de Mujer modelo Varios en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -2075,13 +2075,13 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "c8a063758c0706397883e6c2a0d990a5"
+      "data_hash": "e46e544a6e1c6c448ef19293cc36e0fe"
     },
     {
       "sku": "OFER9830",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Oferta - Variado",
       "short_description": "Oferta de Mujer modelo Variado en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -2123,13 +2123,13 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "5276b7aa8ad292461f9475b651793e30"
+      "data_hash": "a42f9ab1e600d48c209068d429b19094"
     },
     {
       "sku": "OXFO4560",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Oxfort - Gris",
       "short_description": "Oxfort de Mujer modelo Gris en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -2151,7 +2151,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 223,
+      "stock": 221,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -2237,13 +2237,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "a4bf12ebb88b8a79d3d6894381562438"
+      "data_hash": "a8538dc6ec2856c86253dac0bbbc8903"
     },
     {
       "sku": "OXFO6119",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Oxfort - Oxido",
       "short_description": "Oxfort de Mujer modelo Oxido en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -2351,13 +2351,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "c43f903da5334e07a32b77149e750ef6"
+      "data_hash": "67ff7d1854bef76b11dcc21ec25ed651"
     },
     {
       "sku": "OXFO6551",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Oxfort - Camuflado",
       "short_description": "Oxfort de Mujer modelo Camuflado en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -2452,13 +2452,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "2ab5a58b7b17ad5b6042713d478b7f26"
+      "data_hash": "ce3c3e5bf114d28653a5aa669b34c34a"
     },
     {
       "sku": "PANT1241",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Moon - Mom celeste",
       "short_description": "Moon de Mujer modelo Mom celeste en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -2592,13 +2592,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "2ef95e2c070f4b18f2259f9022fc22b9"
+      "data_hash": "abbce92575d893ef74c9b4a86788b27a"
     },
     {
       "sku": "PANT1847",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Maxi Wide - Gris maxi",
       "short_description": "Maxi Wide de Mujer modelo Gris maxi en estilo Tiro Alto.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Alto</li></ul>",
@@ -2732,13 +2732,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "efbfa0d08da8d904263886a26b28f236"
+      "data_hash": "d3d84596dea579df23d52c57eeeada65"
     },
     {
       "sku": "PANT1883",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Oxfort - BOLSILLO BORDADO",
       "short_description": "Oxfort de Mujer modelo BOLSILLO BORDADO en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -2760,7 +2760,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 85,
+      "stock": 84,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -2794,13 +2794,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "a75794f88a518eb61dbf4c8064f19a27"
+      "data_hash": "4e41567cdcbc2d5d332f60eca22aa31f"
     },
     {
       "sku": "PANT1947",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Maxi Wide - Negro cargo",
       "short_description": "Maxi Wide de Mujer modelo Negro cargo en estilo Tiro Alto.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Alto</li></ul>",
@@ -2934,13 +2934,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "153a1c2bd9868bb0f37da92df1e02865"
+      "data_hash": "cc50a0cb1d7e53640327624d54937248"
     },
     {
       "sku": "PANT2259",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Moon - Negro",
       "short_description": "Moon de Mujer modelo Negro en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -3074,13 +3074,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "dbe739633588ef9b3460ae3bdd2b3339"
+      "data_hash": "e8a7bcd847a426d726223c65c93d405e"
     },
     {
       "sku": "PANT2545",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Oxfort - OXFORD TIRO BAJO",
       "short_description": "Detalle de talle y material para OXFORD TIRO BAJO",
       "description": "Detalle de talle y material para OXFORD TIRO BAJO",
@@ -3188,13 +3188,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "a8cb2e8eed8da39fd81ed672166b94a7"
+      "data_hash": "5ca6d43ecdcdfad416c5593d20b7ed6d"
     },
     {
       "sku": "PANT2578",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Wide leg Emilia",
       "short_description": "tela rigida tiro alto talles 36 a 46🔥",
       "description": "tela rigida tiro alto talles 36 a 46🔥",
@@ -3312,13 +3312,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "353f925541b08fe2041ea6ef03b2c7d1"
+      "data_hash": "5e601361c9d552bcb0f3acbe76d31392"
     },
     {
       "sku": "PANT2658",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Wide leg negro tiro bajo",
       "short_description": "Wide Leg de Mujer modelo Wide leg negro tiro bajo en estilo Wide Leg.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Rígid</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Wide Leg</li></ul>",
@@ -3412,13 +3412,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "22d8af97cf3e4dc9d51371e294e3b04c"
+      "data_hash": "3fe2ce2e0f62dcb213b2b598567d2200"
     },
     {
       "sku": "PANT2683",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Clasico Recto - Wide recto chocolate",
       "short_description": "Detalle de talle y material para Wide recto chocolate",
       "description": "Detalle de talle y material para Wide recto chocolate",
@@ -3539,13 +3539,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "3c70504251745fa67bff56d9bf5012a9"
+      "data_hash": "5c566d45fd53c56f9fdb47b37dd18f5a"
     },
     {
       "sku": "PANT2841",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Chupin - Chupin negro",
       "short_description": "Chupin de Mujer modelo Chupin negro en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -3664,13 +3664,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "b3029253832964c0322b79c84cb40244"
+      "data_hash": "66c1fc4c411813eabca873c972bc576c"
     },
     {
       "sku": "PANT2969",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Maxi Wide - Azul",
       "short_description": "Maxi Wide de Mujer modelo Azul en estilo Tiro Alto.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Alto</li></ul>",
@@ -3804,13 +3804,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "bcaefd505d35fcbf9c2a1d0e530e47cb"
+      "data_hash": "f19d3c1ffc31e2dee372d5e91034d312"
     },
     {
       "sku": "PANT3144",
       "woo_id": 815,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Baggy - BAGY NEGRO",
       "short_description": "El Bagy Negro definitivo: denim rígido y calce relajado para marcar tendencia diaria. ✨🖤",
       "description": "<p>El Bagy Negro definitivo: denim rígido y calce relajado para marcar tendencia diaria. ✨🖤</p>\n<p>Redefine tu guardarropa urbano con el <strong>Bagy Negro</strong> de <strong>MINOM OFICIAL</strong>. Diseñado con una silueta amplia y estructura impecable, este jean destaca por su tono negro carbón lavado que aporta una estética contemporánea y versátil para cualquier época del año.</p><p>Su confección en denim rígido garantiza máxima durabilidad y una caída limpia que estiliza el cuerpo sin perder comodidad.</p><ul><li><strong>Material:</strong> Denim 100% rígido de alta resistencia.</li><li><strong>Calce:</strong> Baggy fit de tiro medio-alto con bota ancha relajada.</li><li><strong>Detalles:</strong> Cinco bolsillos funcionales, pasacintos y costuras reforzadas.</li><li><strong>Temporada:</strong> Atemporal (Sin temporada).</li><li><strong>Estilo:</strong> Versatilidad total para combinar con crop tops, básicos y calzado urbano o botas.</li></ul>\n<br><h3>Guía de Talles (Referencial)</h3>\n<table><thead><tr><th>Talle</th><th>Cintura (cm)</th><th>Cadera (cm)</th><th>Largo (cm)</th></tr></thead><tbody><tr><td>36</td><td>66-70</td><td>92-96</td><td>104</td></tr><tr><td>38</td><td>70-74</td><td>96-100</td><td>105</td></tr><tr><td>40</td><td>74-78</td><td>100-104</td><td>106</td></tr><tr><td>42</td><td>78-82</td><td>104-108</td><td>107</td></tr><tr><td>44</td><td>82-86</td><td>108-112</td><td>108</td></tr></tbody></table>",
@@ -3930,13 +3930,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "1990289ffeed3d81f2d9eb95a75c9ae0"
+      "data_hash": "9c05200bcc508e2a8e2c03e5dee0f4cb"
     },
     {
       "sku": "PANT3169",
       "woo_id": 845,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Baggy - Bagy chocolate",
       "short_description": "Baggy de Mujer modelo Bagy chocolate en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -4055,13 +4055,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "ad45bbe459f5a6f0e65a25911295d10a"
+      "data_hash": "368df0ec4a2df088e0eebd3cc770dd90"
     },
     {
       "sku": "PANT3194",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Slouchy - Slouchy negro",
       "short_description": "Detalle de talle y material para Slouchy negro",
       "description": "Detalle de talle y material para Slouchy negro",
@@ -4181,13 +4181,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "4b5d7fe4507e3547443c699b403cd047"
+      "data_hash": "e062a5a2a8a4709fb2fbbc38f7199931"
     },
     {
       "sku": "PANT3236",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Nuevo print",
       "short_description": "Wide Leg de Mujer modelo Nuevo print en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -4209,7 +4209,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 153,
+      "stock": 152,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -4308,13 +4308,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "364be8d60b90e1e1c268a3e2aac903f7"
+      "data_hash": "c5534ed2c0ef0b075c63888d432ea24d"
     },
     {
       "sku": "PANT3257",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Bordado wide",
       "short_description": "Wide Leg de Mujer modelo Bordado wide en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -4336,7 +4336,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 168,
+      "stock": 167,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -4435,13 +4435,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "2742408e2d0ff961ce690c1578ff29c2"
+      "data_hash": "1bce422abb2b26af4b656c529a62b971"
     },
     {
       "sku": "PANT3290",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Baggy - Estampado negro con reguladores",
       "short_description": "Baggy de Mujer modelo Estampado negro con reguladores en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -4562,13 +4562,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "189a41977a8559103aa04712de439784"
+      "data_hash": "8977b8c5fd676d7df6f66208fd15e2cc"
     },
     {
       "sku": "PANT3628",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Maxi Wide - Elastizado azul",
       "short_description": "Maxi Wide de Mujer modelo Elastizado azul en estilo Tiro Alto.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Elastizado</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Alto</li></ul>",
@@ -4702,13 +4702,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "65a33ab797ecc71ed97901cebd8c3db9"
+      "data_hash": "933230312a1904dc7c90e3ea555feda5"
     },
     {
       "sku": "PANT3769",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Baggy - Celeste con reguladores",
       "short_description": "Baggy de Mujer modelo Celeste con reguladores en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -4829,13 +4829,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "724bd908527f6e00a3a1b838fb337a42"
+      "data_hash": "3a02631bed7218fa3560d9d3ffb9fa7c"
     },
     {
       "sku": "PANT3934",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Chupin - Ana celeste",
       "short_description": "Tela elastizada talles 36 a 46",
       "description": "Tela elastizada talles 36 a 46",
@@ -4956,13 +4956,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "02ebf811013242b5aab6c4db48737118"
+      "data_hash": "fde589f2f0229036ad00ab6afbded3df"
     },
     {
       "sku": "PANT4023",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Oxfort - Con bordado celeste",
       "short_description": "Oxfort de Mujer modelo Con bordado celeste en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -5083,13 +5083,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "19604c091048c5890b40b88e73011284"
+      "data_hash": "7400e7076189ee3ccf60a71d5f841731"
     },
     {
       "sku": "PANT4330",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Baggy - Bagy blanco",
       "short_description": "El Bagy Blanco definitivo: corte relajado, tela rígida prémium y actitud urbana imparable. ✨👖",
       "description": "<p>El Bagy Blanco definitivo: corte relajado, tela rígida prémium y actitud urbana imparable. ✨👖</p>\n<p>El Bagy Blanco de MINOM OFICIAL combina la estética urbana contemporánea con una confección impecable. Diseñado en denim rígido de alta durabilidad, ofrece una caída estructurada y auténtica que no pierde su forma con el uso, garantizando un look fresco y versátil para cualquier época del año.</p><ul><li>Corte baggy holgado que prioriza libertad de movimiento y estilo.</li><li>Tejido rígido de máxima calidad y resistencia al desgaste.</li><li>Acabado blanco puro, ideal para combinaciones infinitas.</li><li>Costuras reforzadas y herrajes resistentes para mayor durabilidad.</li><li>Diseño sin temporada, pensado para usar todo el año.</li></ul>\n<br><h3>Guía de Talles (Referencial)</h3>\n<table><thead><tr><th>Talle</th><th>Cintura (cm)</th><th>Cadera (cm)</th><th>Largo (cm)</th></tr></thead><tbody><tr><td>36</td><td>68 - 72</td><td>96 - 100</td><td>104</td></tr><tr><td>38</td><td>72 - 76</td><td>100 - 104</td><td>105</td></tr><tr><td>40</td><td>76 - 80</td><td>104 - 108</td><td>106</td></tr><tr><td>42</td><td>80 - 84</td><td>108 - 112</td><td>107</td></tr><tr><td>44</td><td>84 - 88</td><td>112 - 116</td><td>108</td></tr></tbody></table>",
@@ -5222,13 +5222,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "6bc13cf4ea402e3f3f4ce440dd5558b1"
+      "data_hash": "55ceab9615d9e63310285d7b51627a02"
     },
     {
       "sku": "PANT4385",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Blanco",
       "short_description": "Wide Leg de Mujer modelo Blanco en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -5349,13 +5349,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "c2024f9612363c3058ce1ae2ee47eaaa"
+      "data_hash": "e8f133a4fc2410555e1b0dbb33189b40"
     },
     {
       "sku": "PANT4545",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Gris Claro",
       "short_description": "Wide Leg de Mujer modelo Gris Claro en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -5476,13 +5476,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "0fb4d96e6193d4e463efe2fdafb956c9"
+      "data_hash": "1dc1e9e94a6e0f03afc73789dacb8fd2"
     },
     {
       "sku": "PANT4551",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Baggy - Baggy London",
       "short_description": "tela rigida talles 34 a 44🔥�",
       "description": "tela rigida talles 34 a 44🔥�",
@@ -5602,13 +5602,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "37cf8dfdf3ba8d9531a41100f4aeaead"
+      "data_hash": "82f70fc0de7cbb38064b76e4e9ee7671"
     },
     {
       "sku": "PANT4575",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Oxfort - Negro Localizado",
       "short_description": "Oxfort de Mujer modelo Negro Localizado en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -5727,13 +5727,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "5630eb45d725cef32900e16b69378083"
+      "data_hash": "3c50b28cb62d8bf0a6df5fe9284a4f4d"
     },
     {
       "sku": "PANT4655",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Recto Gris",
       "short_description": "Wide Leg de Mujer modelo Recto Gris en estilo Liso.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Rígid</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Liso</li></ul>",
@@ -5789,13 +5789,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "17885129b0d49724201314f7905d7839"
+      "data_hash": "782e948a1b18340bc18dc009fdf23523"
     },
     {
       "sku": "PANT4657",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Baggy - Baggy animal print",
       "short_description": "tela rigida talles 🔥🔥34",
       "description": "tela rigida talles 🔥🔥34",
@@ -5837,13 +5837,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "f311ae0fd597c2eebf076f83a15cccc5"
+      "data_hash": "85d655610424a9894fe378d492ea3d49"
     },
     {
       "sku": "PANT4710",
-      "woo_id": null,
+      "woo_id": 869,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Chupin - Celeste",
       "short_description": "Chupin de Mujer modelo Celeste en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Elastizado</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -5964,13 +5964,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "856e715b36cdd0e7edbe4544d50ec92f"
+      "data_hash": "c169fd9142c6fa69731255888fa8d27f"
     },
     {
       "sku": "PANT4779",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Oxfort - OXFORD NEGRO",
       "short_description": "Detalle de talle y material para OXFORD NEGRO",
       "description": "Detalle de talle y material para OXFORD NEGRO",
@@ -6091,13 +6091,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "090ff79ffd63856fed27a1d4adb08cb4"
+      "data_hash": "603625a1ca70ac1d2893ae481824e50d"
     },
     {
       "sku": "PANT4983",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Oxfort - BORDADO FLORES OXIDO",
       "short_description": "Oxfort de Mujer modelo BORDADO FLORES OXIDO en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -6218,13 +6218,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "6c68f0357f25eb3de0a936880b0ca0d5"
+      "data_hash": "4201581e13ca5a3e6d14a7801ad036fc"
     },
     {
       "sku": "PANT5258",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Wide chocolate",
       "short_description": "Wide Leg de Mujer modelo Wide chocolate en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -6356,13 +6356,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "7617188687f4228e9bf501a15bf906d0"
+      "data_hash": "8879dba8e8138b6a879cd649826580cf"
     },
     {
       "sku": "PANT5578",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Negro estampado",
       "short_description": "Wide Leg de Mujer modelo Negro estampado en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -6483,13 +6483,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "290ad9477f6ea70203e5a70e514133df"
+      "data_hash": "d572f3a4b68ca26424b168b10bc325e7"
     },
     {
       "sku": "PANT5614",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Animal print",
       "short_description": "Wide Leg de Mujer modelo Animal print en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -6610,13 +6610,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "6d179455693cb86f30b28c2bb7f976ec"
+      "data_hash": "3a0bd5f51178c43a494cd9fd5db6bcea"
     },
     {
       "sku": "PANT5798",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Oxfort - oxford oxido tiro alto",
       "short_description": "Detalle de talle y material para oxford oxido tiro alto",
       "description": "Detalle de talle y material para oxford oxido tiro alto",
@@ -6737,13 +6737,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "bf2051957a6de11e7ce812399a6fa7df"
+      "data_hash": "04d770f57843e362e5eeb67c6003b096"
     },
     {
       "sku": "PANT5968",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Oxfort - Elastizado tiro bajo",
       "short_description": "Oxfort de Mujer modelo Elastizado tiro bajo en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -6862,13 +6862,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "1162dd89510a1ca36a00bdb91c42267c"
+      "data_hash": "61a57ecad76f49dc6a81ce219a20c7b6"
     },
     {
       "sku": "PANT6359",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Negro elastizado con recorte",
       "short_description": "Wide Leg de Mujer modelo Negro elastizado con recorte en estilo Tiro Alto.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Elastizado</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Alto</li></ul>",
@@ -7002,13 +7002,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "424455bc573b27f5b5d8fa4653304ec1"
+      "data_hash": "48c8b68155a19f6340b985a3498d3489"
     },
     {
       "sku": "PANT6509",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Negro con roturas",
       "short_description": "Wide Leg de Mujer modelo Negro con roturas en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -7129,13 +7129,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "0a984d7fae68e033bb4a119a2aab5c8f"
+      "data_hash": "ae1e29b95699f1e5c7e51330aa11fd75"
     },
     {
       "sku": "PANT6545",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Clasico Recto - Wide recto bordo",
       "short_description": "Detalle de talle y material para Wide recto bordo",
       "description": "Detalle de talle y material para Wide recto bordo",
@@ -7256,13 +7256,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "9368c30e0c9be3c2b5973365b4d678b3"
+      "data_hash": "4edc53ad071e5bda2962f9f1c9f8e486"
     },
     {
       "sku": "PANT7106",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Clasico Recto - Wide recto tiro medio",
       "short_description": "Detalle de talle y material para Wide recto tiro medio",
       "description": "Detalle de talle y material para Wide recto tiro medio",
@@ -7383,13 +7383,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "07b1f0eb177be0ee31097ebb5496db77"
+      "data_hash": "3891f1643bd59298256515003337a3e0"
     },
     {
       "sku": "PANT7325",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Baggy - Grisss",
       "short_description": "Baggy de Mujer modelo Grisss en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -7431,13 +7431,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "274da6ad5f686e08d906b1704d227eaf"
+      "data_hash": "2f971f4de15c4e051b100a6f52422101"
     },
     {
       "sku": "PANT7332",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Oxfort - Oxford azul",
       "short_description": "#ERROR!",
       "description": "#ERROR!",
@@ -7558,13 +7558,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "95306418b7dffd9d3163fdf2529eaa92"
+      "data_hash": "385e62b2bfff50e84e0d0d6edf180149"
     },
     {
       "sku": "PANT7432",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Wide leg Lucia",
       "short_description": "Detalle de talle y material para Wide leg Lucia",
       "description": "Detalle de talle y material para Wide leg Lucia",
@@ -7697,13 +7697,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "201fbe147e4c81983fc87ef1aac2ff4a"
+      "data_hash": "eec486059109eda86665fef9e3abb10d"
     },
     {
       "sku": "PANT7616",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Slouchy - Slouchy Amely",
       "short_description": "Detalle de talle y material para Slouchy Amely",
       "description": "Detalle de talle y material para Slouchy Amely",
@@ -7823,13 +7823,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "f9c4efb950cff45a58f7a93f87f8ccb7"
+      "data_hash": "aff8f1b91d20fa053da2520df260c190"
     },
     {
       "sku": "PANT7862",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Negro Bastones",
       "short_description": "Wide Leg de Mujer modelo Negro Bastones en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -7950,13 +7950,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "0247e13d34ad078eb02544c7f0c2b30f"
+      "data_hash": "eeb6ffbc9197f295c63517a538e405e8"
     },
     {
       "sku": "PANT8140",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Maxi Wide - Negro con Recorte",
       "short_description": "Maxi Wide de Mujer modelo Negro con Recorte en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -8090,13 +8090,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "61f759f0c92f7f0f21c2ce47ae4feba9"
+      "data_hash": "e0b1545e4f34d2151272d777dd581830"
     },
     {
       "sku": "PANT8193",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Baggy - bagy dakota gris",
       "short_description": "Baggy de Mujer modelo bagy dakota gris en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -8217,13 +8217,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "0dc59769f76fe01f65758692a3cecd8d"
+      "data_hash": "94d6eefd8ef5868528f2f4c5a6476c4e"
     },
     {
       "sku": "PANT8212",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Clasico Recto - Recto tiro medio elastizado",
       "short_description": "Detalle de talle y material para Recto tiro medio elastizado",
       "description": "Detalle de talle y material para Recto tiro medio elastizado",
@@ -8344,13 +8344,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "343f09ecb18af2cbbb745b1e807d697c"
+      "data_hash": "0d04d1b0b0cc2417ce985cc526d51880"
     },
     {
       "sku": "PANT8348",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Maxi Wide - Palazo print",
       "short_description": "Maxi Wide de Mujer modelo Palazo print en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -8484,13 +8484,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "7c592f2b676c33faf12931452105add4"
+      "data_hash": "d2f02ffdf465ed6764c2a8d8c551be4b"
     },
     {
       "sku": "PANT8376",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Oxfort - oxford tiro bajoceleste",
       "short_description": "Detalle de talle y material para oxford tiro bajoceleste",
       "description": "Detalle de talle y material para oxford tiro bajoceleste",
@@ -8624,13 +8624,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "327a172312412268da3f199699c62393"
+      "data_hash": "d1fca133157d5a223a12c398462f3e77"
     },
     {
       "sku": "PANT8389",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Wide leg Bela",
       "short_description": "Detalle de talle y material para Wide leg Bela",
       "description": "Detalle de talle y material para Wide leg Bela",
@@ -8737,13 +8737,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "bffb0da04fd6b3bf2c125597dd397a78"
+      "data_hash": "eaf5d2211ca8cf49ceb842b6061be58b"
     },
     {
       "sku": "PANT8582",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Moon - mom azul",
       "short_description": "Detalle de talle y material para mom azul",
       "description": "Detalle de talle y material para mom azul",
@@ -8851,13 +8851,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "d384e1dd6737f8d3805ccc4a70848eb1"
+      "data_hash": "39338ef6c1acead65159e68727b53b57"
     },
     {
       "sku": "PANT8838",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Maxi Wide - Print gris",
       "short_description": "Maxi Wide de Mujer modelo Print gris en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -8991,13 +8991,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "116a4a24030e01f19b58fe1953dde3c2"
+      "data_hash": "03e4e20c9f6424f2cbde919881c6e348"
     },
     {
       "sku": "PANT8904",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Wide tiro bajo bordo",
       "short_description": "Detalle de talle y material para Wide tiro bajo bordo",
       "description": "Detalle de talle y material para Wide tiro bajo bordo",
@@ -9117,13 +9117,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "6e8942365d399a211df51ac0c1382235"
+      "data_hash": "c06e98985d812020bce8d52a5858a094"
     },
     {
       "sku": "PANT8946",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Baggy - Carpintero gris",
       "short_description": "Baggy de Mujer modelo Carpintero gris en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -9242,13 +9242,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "be2d3ee5a35004181100d9f565a21a2e"
+      "data_hash": "d996720e03e9c1f92f427046f141b80f"
     },
     {
       "sku": "PANT9048",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Baggy - Oxido",
       "short_description": "Baggy de Mujer modelo Oxido en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -9369,13 +9369,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "0b7d688e5e0bb13107346e2205fe8830"
+      "data_hash": "959080c904892feaa552f7973fdf4dea"
     },
     {
       "sku": "PANT9126",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Baggy - Con regulador gris",
       "short_description": "Baggy de Mujer modelo Con regulador gris en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -9496,13 +9496,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "0b771f70a51257ad544c436568e9dd24"
+      "data_hash": "a9e005fe11d12f5c5b20ccb6c21ce752"
     },
     {
       "sku": "PANT9228",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Wide leg Borravino",
       "short_description": "Detalle de talle y material para Wide leg Borravino",
       "description": "Detalle de talle y material para Wide leg Borravino",
@@ -9622,13 +9622,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "e885005ef34d9f4ffe368b453c58771d"
+      "data_hash": "f3134795601c14eed4b576de448af4d8"
     },
     {
       "sku": "PANT9288",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Chupin - Azul",
       "short_description": "#ERROR!",
       "description": "#ERROR!",
@@ -9749,13 +9749,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "bbd24a0dd82cec6be0053ea7dc9720b7"
+      "data_hash": "31eacce383f5737a9ae1fa0153aecc31"
     },
     {
       "sku": "PANT9631",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Oxfort - OXFORD AZUL",
       "short_description": "Detalle de talle y material para oxford azul",
       "description": "Detalle de talle y material para oxford azul",
@@ -9822,13 +9822,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "ea64d1b669c0cfb349d69dda1c6f0d3b"
+      "data_hash": "f3791c33925277c70adaff22d1e1dc77"
     },
     {
       "sku": "PANT9681",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Maxi Wide - Maxiwide negro",
       "short_description": "Maxi Wide de Mujer modelo Maxiwide negro en estilo Con recortes.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Rígid</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Con recortes</li></ul>",
@@ -9884,13 +9884,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "0c8f12d7582019f9ac100c1fdde93022"
+      "data_hash": "57687e7d00122882c067d0cf1fe0a4bb"
     },
     {
       "sku": "PANT9862",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Clasico Recto - recto azul intenso",
       "short_description": "Detalle de talle y material para Wide recto elastizado negro",
       "description": "Detalle de talle y material para Wide recto elastizado negro",
@@ -10011,13 +10011,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "4e86fe0625ceb10d75c6570ab94ae4a7"
+      "data_hash": "6f2fa3b850939f83703feaf12c2d5035"
     },
     {
       "sku": "POLL3123",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Pollera - Bordado",
       "short_description": "Pollera de Mujer modelo Bordado en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -10039,7 +10039,7 @@
       },
       "regular_price": "24000.00",
       "sale_price": "",
-      "stock": 92,
+      "stock": 91,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -10059,13 +10059,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "60b9cac1bddfd9411574de15bb5ed7a8"
+      "data_hash": "35ba65efced0e66d9f98f6a23d9b94c4"
     },
     {
       "sku": "POLL3404",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Pollera - Negro",
       "short_description": "Pollera de Mujer modelo Negro en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -10087,7 +10087,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 166,
+      "stock": 163,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -10186,13 +10186,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "9f71a9447e2fcc732de6f2e48f271363"
+      "data_hash": "4e29f71ff83a631f364b52178d0c4614"
     },
     {
       "sku": "POLL4943",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Pollera - Short pollera solapa",
       "short_description": "Pollera de Mujer modelo Short pollera solapa en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -10313,13 +10313,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "53c375add7462e781ec4c05a68f20181"
+      "data_hash": "48f65a5856813c6be899d5d9e58877a6"
     },
     {
       "sku": "POLL7459",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Pollera - Short pollera oxido",
       "short_description": "Pollera de Mujer modelo Short pollera oxido en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Elastizado</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -10453,13 +10453,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "a3d0a2cfb1731547b8e9a739635956e6"
+      "data_hash": "9f7fc53e6ef47cc0dd594e1b8faa5c9c"
     },
     {
       "sku": "REME2429",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Remera - Basicos",
       "short_description": "Remera de Mujer modelo Basicos en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Gabardina Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -10501,13 +10501,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "5e7317ebe4b082dd77e5d15d4ba58b10"
+      "data_hash": "fbf677a09cba30d67d5337c62f98e70f"
     },
     {
       "sku": "SHOR1274",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Deflecado",
       "short_description": "Short de Mujer modelo Deflecado en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -10529,7 +10529,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 194,
+      "stock": 191,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -10615,13 +10615,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "91c612edf5dd0454d34a998c16a1dad4"
+      "data_hash": "6b83b2f1701c5e8763a1ac6a825efa91"
     },
     {
       "sku": "SHOR1716",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Blanco",
       "short_description": "Short de Mujer modelo Blanco en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -10643,7 +10643,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 13,
+      "stock": 9,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -10729,13 +10729,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "8bdd62467cebafb6fc500d837e5e57d4"
+      "data_hash": "0168315615f937fe5621c450faf9183a"
     },
     {
       "sku": "SHOR2510",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Azul clasico",
       "short_description": "Short de Mujer modelo Azul clasico en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -10867,13 +10867,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "68ad077910225d3a9b92b4a609b35e9b"
+      "data_hash": "1cffd1e2b6354f4b767fe0f504437cb1"
     },
     {
       "sku": "SHOR3989",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Negro",
       "short_description": "Short de Mujer modelo Negro en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -10895,7 +10895,7 @@
       },
       "regular_price": "23000.00",
       "sale_price": "",
-      "stock": 411,
+      "stock": 410,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -10915,13 +10915,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "1507f1de0d3d1d85f038c9e33cb4b9c3"
+      "data_hash": "dd4b549652989baa2861f2eb7df6ed4d"
     },
     {
       "sku": "SHOR4263",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Deflecado oxido",
       "short_description": "Short de Mujer modelo Deflecado oxido en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -10943,7 +10943,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 97,
+      "stock": 95,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -11042,13 +11042,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "3f78cd3fb6a17cb69ce8159058e62172"
+      "data_hash": "5ff426b6781bac42ffb1c6ace5e15590"
     },
     {
       "sku": "SHOR4641",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Negro tachas",
       "short_description": "Short de Mujer modelo Negro tachas en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -11154,13 +11154,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "8ceb428e9b40099fd1a3db0756f6e585"
+      "data_hash": "7d6a4771ffb4cf2ffa265afae0653bdb"
     },
     {
       "sku": "SHOR4724",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Celeste deflecado",
       "short_description": "Short de Mujer modelo Celeste deflecado en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -11202,13 +11202,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "46c7f117c42bd494c2c24be9ed9f0ba4"
+      "data_hash": "07a925fee7cfe28d356d836078b3dac6"
     },
     {
       "sku": "SHOR4839",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Print claro",
       "short_description": "Short de Mujer modelo Print claro en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -11316,13 +11316,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "6141a2407cc0bb7136229874b38d9252"
+      "data_hash": "9b130a8faf08899ee2f99be4a5a9e58c"
     },
     {
       "sku": "SHOR5261",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Celeste",
       "short_description": "Short de Mujer modelo Celeste en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -11456,13 +11456,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "c8df01e0ac7c175cca4aced1cd01bd7e"
+      "data_hash": "57b245b358f8c4148adf82734d7aad69"
     },
     {
       "sku": "SHOR5537",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - print",
       "short_description": "Short de Mujer modelo print en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -11484,7 +11484,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 68,
+      "stock": 63,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -11570,13 +11570,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "d4b01b9727b3303e71bd12d0ec3f9b02"
+      "data_hash": "6ae32b1c8a5180a143b18f2a035825a4"
     },
     {
       "sku": "SHOR5810",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Short tachas",
       "short_description": "Short de Mujer modelo Short tachas en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -11598,7 +11598,7 @@
       },
       "regular_price": "26000.00",
       "sale_price": "",
-      "stock": 211,
+      "stock": 210,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -11618,13 +11618,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "fe1b9c405d7180ca3b3d06ad5ea44a2f"
+      "data_hash": "2f4df592bd6353565691d1484ae3e208"
     },
     {
       "sku": "SHOR5970",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Dobladillo reverso oxido/celeste",
       "short_description": "Short de Mujer modelo Dobladillo reverso oxido/celeste en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -11646,7 +11646,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 169,
+      "stock": 167,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -11745,13 +11745,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "aa8e6bbf0e132e45496164b3e886c16d"
+      "data_hash": "0f151e811bf2b88343241e187d8cadfc"
     },
     {
       "sku": "SHOR6388",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Azul",
       "short_description": "Short de Mujer modelo Azul en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -11773,7 +11773,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 380,
+      "stock": 379,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -11872,13 +11872,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "1d0fa547a6b1e7bed134703fc30ab7cb"
+      "data_hash": "0d31eead73f43af6fea9c67ecacf5a6a"
     },
     {
       "sku": "SHOR6699",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - celeste bordado",
       "short_description": "Short de Mujer modelo celeste bordado en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -11900,7 +11900,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 160,
+      "stock": 158,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -11986,13 +11986,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "12327117d286a1fbc7f985e478d56a36"
+      "data_hash": "787057446d33418bb4b6dcebd7f5910e"
     },
     {
       "sku": "SHOR6935",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Blanco",
       "short_description": "Short de Mujer modelo Blanco en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -12124,13 +12124,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "9a508eff098f7fbc48b4753698c256bc"
+      "data_hash": "0072c1a6dd0d913961fb719a70d62cc5"
     },
     {
       "sku": "SHOR7133",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Elastizado celeste",
       "short_description": "Short de Mujer modelo Elastizado celeste en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Elastizado</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -12152,7 +12152,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 236,
+      "stock": 234,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -12251,13 +12251,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "2b16fc3a3f181cb92fa2ec30594fe74a"
+      "data_hash": "947fbcb43a036fe3937267f7d65a093e"
     },
     {
       "sku": "SHOR7836",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Elastizado oxido",
       "short_description": "Short de Mujer modelo Elastizado oxido en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Elastizado</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -12279,7 +12279,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 81,
+      "stock": 80,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -12378,13 +12378,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "22448f649343cedf12e297898e1fcf41"
+      "data_hash": "81cfcbe8658d930feec38421c4c59500"
     },
     {
       "sku": "SHOR8812",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Elastizado negro",
       "short_description": "Short de Mujer modelo Elastizado negro en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Elastizado</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -12492,13 +12492,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "f3a830b3e7d02f710f99dbfe8fc7e008"
+      "data_hash": "339c18f31973a17e075142ea2dc12200"
     },
     {
       "sku": "SHOR9772",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - bordado",
       "short_description": "Short de Mujer modelo bordado en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -12619,13 +12619,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "0025981a9450be623bf1a5586e1788f4"
+      "data_hash": "b9abb039fe8a278a4b084a094443207d"
     },
     {
       "sku": "TOP1511",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Top - Top colores",
       "short_description": "Top de Mujer modelo Top colores en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -12665,13 +12665,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "bc3994e8daa3c1d5b956ef0f122eaa13"
+      "data_hash": "21828417d0046e8bf0e90d29a5050c9a"
     },
     {
       "sku": "TOP2717",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Top - Importado",
       "short_description": "Top de Mujer modelo Importado en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Elastizado</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -12713,13 +12713,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "c69ef673360adcdafdad9dec1952b0d6"
+      "data_hash": "63eed39c0394475a99eef695af3902fa"
     },
     {
       "sku": "TOP5629",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Top - Encaje",
       "short_description": "Top de Mujer modelo Encaje en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Elastizado</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -12761,13 +12761,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "f80197c981a7212389ef1f2389b60c3b"
+      "data_hash": "0cfd0da912164f220eac45c8b72aa155"
     },
     {
       "sku": "TOP5771",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Top - top 2",
       "short_description": "Top de Mujer modelo top 2 en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -12809,13 +12809,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "551328a767850e68565ced433cc50624"
+      "data_hash": "d7c407e080f658ede390203f56f2cdb1"
     },
     {
       "sku": "TOP9987",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Top - Tiras",
       "short_description": "Top de Mujer modelo Tiras en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Elastizado</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -12857,13 +12857,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "0fe4ccd43df610f8f5b2020f6420f3b5"
+      "data_hash": "bf12a2afb2c868473370ba57e6806d91"
     },
     {
       "sku": "WIDE1726",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Blanco",
       "short_description": "Wide Leg de Mujer modelo Blanco en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -12883,7 +12883,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 221,
+      "stock": 220,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -12982,13 +12982,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "45b0658f56ecbf8c505da6ea6af9c7b2"
+      "data_hash": "d11681ca493d027f546719346b7576ef"
     },
     {
       "sku": "WIDE5209",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Brillos",
       "short_description": "Wide Leg de Mujer modelo Brillos en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> VERANO</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -13120,13 +13120,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "a34dfb48133250a63e129f0b02b5188b"
+      "data_hash": "6e56eac6abeba1c53c197df666b50547"
     },
     {
       "sku": "TOP3570",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Top - lentejuelas",
       "short_description": "Top de Mujer modelo lentejuelas en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -13148,7 +13148,7 @@
       },
       "regular_price": "18000.00",
       "sale_price": "",
-      "stock": 0,
+      "stock": 252,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -13168,13 +13168,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "b8f123832bbab0f554a4b81f5d1b3dcc"
+      "data_hash": "1415d5f54e0f0c6dfef2dbefe5d9c4c4"
     },
     {
       "sku": "REME3706",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Remera - manga larga lentejuela",
       "short_description": "Remera de Mujer modelo manga larga lentejuela en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -13216,13 +13216,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "eb072507132b0459bcf9980662b441d9"
+      "data_hash": "80b45ef39da6be21309e244ee0a0f153"
     },
     {
       "sku": "BODD3940",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Boddy - varios colores",
       "short_description": "Boddy de Mujer modelo varios colores en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -13264,13 +13264,13 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "fe249300b4b623184d1ce94dc3a40d71"
+      "data_hash": "fc5ff113560fa0d5c1099aa8f07c55a6"
     },
     {
       "sku": "BERM3040",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Bermuda - Cargo Beige",
       "short_description": "Bermuda de Mujer modelo Cargo Beige en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -13389,13 +13389,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "f631644b3bcaf19f62c5bcb588dd16cc"
+      "data_hash": "ef4c109c8bb41fc682417246070ba8d0"
     },
     {
       "sku": "SHOR6335",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - blanco de puntos",
       "short_description": "Short de Mujer modelo blanco de puntos en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -13417,7 +13417,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 164,
+      "stock": 162,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -13516,13 +13516,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "1bbad3151c4a1df81bc552f6c9407294"
+      "data_hash": "a639399763baf73cac65cd8d4872ca07"
     },
     {
       "sku": "SHOR9581",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - blanco liso con ruedo",
       "short_description": "Short de Mujer modelo blanco liso con ruedo en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -13544,7 +13544,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 197,
+      "stock": 194,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -13643,13 +13643,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "4842874b1ed16fc75ef4201cd5960ad4"
+      "data_hash": "54516823ff29da1f57a106b179ec4a19"
     },
     {
       "sku": "SHOR2304",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - celeste cintura asimétrica doble boton",
       "short_description": "Short de Mujer modelo celeste cintura asimétrica doble boton en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -13770,13 +13770,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "fa065f3b090962551212d6fe745b5e88"
+      "data_hash": "63aad84a2211b5ac299c6aaa5145d4e7"
     },
     {
       "sku": "SHOR3447",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - celeste y oxido bolsillo cuadrado",
       "short_description": "Short de Mujer modelo celeste y oxido bolsillo cuadrado en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -13798,7 +13798,7 @@
       },
       "regular_price": "23000.00",
       "sale_price": "",
-      "stock": 228,
+      "stock": 221,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -13818,13 +13818,13 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "c7332e847e26dfdbcb0a343441dc744c"
+      "data_hash": "80c111aab49bdc9cc42a89399e0baea9"
     },
     {
       "sku": "WIDE8605",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Azul localizado tiro medio alto",
       "short_description": "Wide Leg de Mujer modelo Azul localizado tiro medio alto en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -13930,13 +13930,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "abb05fdf8953ee6da61d02e0adcfecd4"
+      "data_hash": "a7c947af6fa63c28707f54bdc1f3c387"
     },
     {
       "sku": "BERM7472",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Bermuda - oxido de recorte",
       "short_description": "Bermuda de Mujer modelo oxido de recorte en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -14031,13 +14031,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "d865a5ce6d050070083ef7f8743ea6a8"
+      "data_hash": "a5c64172979383bfbecd9d67f9f136ff"
     },
     {
       "sku": "WIDE4284",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Colores Botones",
       "short_description": "Wide Leg de Mujer modelo Colores Botones en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -14158,13 +14158,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "74a766561ca096442b47922acb2bd7e2"
+      "data_hash": "b1769ced746d4a21e024e79268911f6b"
     },
     {
       "sku": "BERM6803",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Bermuda - oxido rigida corta",
       "short_description": "Bermuda de Mujer modelo oxido rigida corta en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -14283,13 +14283,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "5b9f66ebc2b9997eb211a5f7c42f2368"
+      "data_hash": "2634cc268f03cf3e24aec38ad48f473e"
     },
     {
       "sku": "BERM9870",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Bermuda - celeste cargo rigida",
       "short_description": "Bermuda de Mujer modelo celeste cargo rigida en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -14311,7 +14311,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 85,
+      "stock": 84,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -14410,13 +14410,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "51a837c539a7ce132dfd70f77f69efe5"
+      "data_hash": "29f3e05ae467f16981f4d25ff79bf660"
     },
     {
       "sku": "BERM6222",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Bermuda - Negra Lavada Rigida",
       "short_description": "Bermuda de Mujer modelo Negra Lavada Rigida en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -14537,13 +14537,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "266896e5eeee35e3ac1124a32ade510c"
+      "data_hash": "39b1d596e91c8a2ef164fcec23806bb0"
     },
     {
       "sku": "POLL2211",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Pollera - Cargo Celeste Rigida",
       "short_description": "Pollera de Mujer modelo Cargo Celeste Rigida en estilo Tiro Medio.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Medio</li></ul>",
@@ -14664,13 +14664,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "90ee37d7d9593131bf9ec405a4e85534"
+      "data_hash": "959702f4c7d91ff0bbb377ebc191f3c5"
     },
     {
       "sku": "POLL4323",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Pollera - shorts pollera rosa/pistacho Rigido",
       "short_description": "Pollera de Mujer modelo shorts pollera rosa/pistacho Rigido en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -14692,7 +14692,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 63,
+      "stock": 62,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -14778,13 +14778,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "91ac9444e070002773a3ed32f51d2585"
+      "data_hash": "766972109964792ca699f52551187fb8"
     },
     {
       "sku": "BERM4398",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Bermuda - Camuflado Cargo Verde/Rosa",
       "short_description": "Bermuda de Mujer modelo Camuflado Cargo Verde/Rosa en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -14806,7 +14806,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 147,
+      "stock": 138,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -14905,13 +14905,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "6bb67bb9bf5f01b27002845402f0e464"
+      "data_hash": "641b8373414309891a2ace281c8467d5"
     },
     {
       "sku": "BERM6076",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Bermuda - oxida bolsillo grande",
       "short_description": "Bermuda de Mujer modelo oxida bolsillo grande en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -14933,7 +14933,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 263,
+      "stock": 261,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -15045,13 +15045,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "18ae6cac30fea03c1c5fa77657b8449e"
+      "data_hash": "546a0c9d637379084ae082aeda0086c5"
     },
     {
       "sku": "SHOR5755",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - camu",
       "short_description": "Short de Mujer modelo camu en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -15073,7 +15073,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 307,
+      "stock": 305,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -15172,13 +15172,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "e33ade9cc2580eb6b9dbdf886daaccc5"
+      "data_hash": "846411a28045d03b648fc9e6eb90d062"
     },
     {
       "sku": "SHOR8131",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - clasico  negro rigido",
       "short_description": "Short de Mujer modelo clasico  negro rigido en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -15200,7 +15200,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 271,
+      "stock": 270,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -15299,13 +15299,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "ff63f78b07ac14834e6d7a323996a87f"
+      "data_hash": "7c2dec9039a4be933eef42e4ac7e2f9d"
     },
     {
       "sku": "SHOR6163",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Navidad Dos Botones",
       "short_description": "Short de Mujer modelo Navidad Dos Botones en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -15327,7 +15327,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 231,
+      "stock": 230,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -15426,13 +15426,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "5f3eeff798cf9a307533734fd7362177"
+      "data_hash": "7c5df13ce6556ee0868d49535ce85714"
     },
     {
       "sku": "POLL5281",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Pollera - con Regulador celeste",
       "short_description": "Pollera de Mujer modelo con Regulador celeste en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -15454,7 +15454,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 182,
+      "stock": 180,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -15501,13 +15501,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "58d08e6fdefeb26755e08698cca1e144"
+      "data_hash": "02f131e2283291b5343ccb3d71ced239"
     },
     {
       "sku": "OFER9718",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Oferta - Varios",
       "short_description": "Oferta de Mujer modelo Varios en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -15527,7 +15527,7 @@
       },
       "regular_price": "15000.00",
       "sale_price": "",
-      "stock": 222,
+      "stock": 220,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -15547,13 +15547,13 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "024524693e35a56c7c75d1bd6568edf5"
+      "data_hash": "03540d8bb11cb463d3a637152b8843fd"
     },
     {
       "sku": "SHOR7949",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - mini Deflecado Negro",
       "short_description": "Short de Mujer modelo mini Deflecado Negro en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -15661,13 +15661,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "b59decf644cdb6f0bc85c2cb45d24762"
+      "data_hash": "b55653330fe71f9fae561aea8fdb452c"
     },
     {
       "sku": "SHOR4055",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Clasico azul Nevado",
       "short_description": "Short de Mujer modelo Clasico azul Nevado en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -15689,7 +15689,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 228,
+      "stock": 224,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -15788,13 +15788,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "882619226486f1243a08989f356fa44a"
+      "data_hash": "a174a697fe819165297ae8b009286dfc"
     },
     {
       "sku": "SHOR3514",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Mini Celeste con ruedo",
       "short_description": "Short de Mujer modelo Mini Celeste con ruedo en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -15915,13 +15915,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "82972a2c33c3ccd728293309f7520b1d"
+      "data_hash": "7705bab4dd717528c8d090ea85c4e61c"
     },
     {
       "sku": "POLL8376",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Pollera - Short pollera Oxido elastizada",
       "short_description": "Pollera de Mujer modelo Short pollera Oxido elastizada en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Elastizado</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -15943,7 +15943,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 217,
+      "stock": 214,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -16042,13 +16042,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "002020ca386934fea574cdfdf5e778bd"
+      "data_hash": "cde341df4e4495b3fd06b6d8b12cd09d"
     },
     {
       "sku": "SHOR3480",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - beige",
       "short_description": "Short de Mujer modelo beige en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -16156,13 +16156,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "94a29884fe9e4d3fa2877559b3201321"
+      "data_hash": "13c001fc76c4bf659c8f18e8b404f207"
     },
     {
       "sku": "SHOR9221",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - variado Deflecado",
       "short_description": "Short de Mujer modelo variado Deflecado en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -16283,13 +16283,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "6341ad2109beab5273a155714b073208"
+      "data_hash": "7c17cdfbd702cf248c960b9f38b5baaa"
     },
     {
       "sku": "SHOR6516",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - negro Deflecado",
       "short_description": "Short de Mujer modelo negro Deflecado en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -16410,13 +16410,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "f835e936184a959fc10ac2df7069c169"
+      "data_hash": "dcc9f825dd7d7ab8548477bdbd0fca21"
     },
     {
       "sku": "SHOR3234",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Gris Claro Deflecado",
       "short_description": "Short de Mujer modelo Gris Claro Deflecado en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -16438,7 +16438,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 87,
+      "stock": 85,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -16537,13 +16537,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "561798d73ae8e29e5f2f35bdd3f56cba"
+      "data_hash": "2f144946a547e2fb8f05b5dfe434b576"
     },
     {
       "sku": "WIDE2097",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Camu Rosa Verde",
       "short_description": "Wide Leg de Mujer modelo Camu Rosa Verde en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -16664,13 +16664,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "866218107d7b9473edb627047fa2309f"
+      "data_hash": "7247aa7a927a98a0a6c2fe5bd60559c1"
     },
     {
       "sku": "WIDE8985",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Camu Rosa Verde",
       "short_description": "Wide Leg de Mujer modelo Camu Rosa Verde en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -16791,13 +16791,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "03be14ef16748bb4f9bed04cacc2fc48"
+      "data_hash": "1e3243a8cd64cb966f048624af22b97d"
     },
     {
       "sku": "WIDE8608",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Celeste / Oxido TiroBajo",
       "short_description": "Wide Leg de Mujer modelo Celeste / Oxido TiroBajo en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -16819,7 +16819,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 186,
+      "stock": 180,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -16918,13 +16918,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "e19b2f0fc91c3a70553d56abef2cfa64"
+      "data_hash": "d37ea4f7f1d6abdceed4d4b00cc1b510"
     },
     {
       "sku": "SHOR6239",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Brillos Negro Gris",
       "short_description": "Short de Mujer modelo Brillos Negro Gris en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -17043,13 +17043,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "24acae8da205ea1061813b6b2540dd9c"
+      "data_hash": "a2586bfbf69a1e817d16da01a5b2d034"
     },
     {
       "sku": "CHUP1533",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Chupin - azul lavado",
       "short_description": "Chupin de Mujer modelo azul lavado en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -17196,13 +17196,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "f20a277ceb4a72157eec9e784d70ec4f"
+      "data_hash": "aea1e58325dee27430db6033bdbe1a36"
     },
     {
       "sku": "POLL8145",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Pollera - Oxida Celeste Rigida",
       "short_description": "Pollera de Mujer modelo Oxida Celeste Rigida en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -17224,7 +17224,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 136,
+      "stock": 133,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -17323,13 +17323,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "dd09281520654daa3da7954789a8811c"
+      "data_hash": "98856cab1614c8364cbeff407417ca7c"
     },
     {
       "sku": "OFER7360",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Oferta - Capri azul",
       "short_description": "Oferta de Mujer modelo Capri azul en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -17371,13 +17371,13 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "50c1cef8443f3375eda6d9f28f5a196b"
+      "data_hash": "04d26c2f2deee47e4751a32261faabf1"
     },
     {
       "sku": "OFER4144",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Oferta - Bermuda Corta naranja",
       "short_description": "Oferta de Mujer modelo Bermuda Corta naranja en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -17485,13 +17485,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "ba18301b15ee9aab3fb060482c980b11"
+      "data_hash": "a0525417fb2cd2101978a315b67889f1"
     },
     {
       "sku": "OFER6316",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Oferta - Polleras Variadas",
       "short_description": "Oferta de Mujer modelo Polleras Variadas en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -17533,13 +17533,13 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "488c80db36dcb5d5abf05cf3d0d78e8e"
+      "data_hash": "3279f9b657905cedc4c3db339fd4b6e8"
     },
     {
       "sku": "POLL7447",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Pollera - Blanca Rigida",
       "short_description": "Pollera de Mujer modelo Blanca Rigida en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -17561,7 +17561,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 285,
+      "stock": 284,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -17647,13 +17647,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "adabae660bfe3c81d7b0e10ea3df0562"
+      "data_hash": "9a63446ae39155d373347a34ab133184"
     },
     {
       "sku": "BAGG4941",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Baggy - Print Negro/Gris",
       "short_description": "Baggy de Mujer modelo Print Negro/Gris en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -17772,13 +17772,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "55c678c16a008339614698941ca4f710"
+      "data_hash": "d4225a33d4d155e13298f28084e98d63"
     },
     {
       "sku": "SHOR6577",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Gris Tiro Medio/Alto",
       "short_description": "Short de Mujer modelo Gris Tiro Medio/Alto.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li></ul>",
@@ -17798,7 +17798,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 325,
+      "stock": 323,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -17923,13 +17923,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "7cea9b04d007eb2bd9f6877e55d14ff9"
+      "data_hash": "48b8eb3b9cdc27e4eafd5a6de76d2884"
     },
     {
       "sku": "PESC4073",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Pescador - Oxido Elastizado Boton",
       "short_description": "Pescador de Mujer modelo Oxido Elastizado Boton en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Elastizado</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -17951,7 +17951,7 @@
       },
       "regular_price": "27000.00",
       "sale_price": "",
-      "stock": 256,
+      "stock": 254,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -17971,13 +17971,13 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "53430f46b4f855e598f395b77a257669"
+      "data_hash": "c73460870b3d9a0f459f53071de375f7"
     },
     {
       "sku": "BERM8158",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Bermuda - Elastizada Corta",
       "short_description": "Bermuda de Mujer modelo Elastizada Corta en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Elastizado</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -18085,13 +18085,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "07726aa587ed785dee8dcaa799201e60"
+      "data_hash": "73cded280882721011a27e494a5108c3"
     },
     {
       "sku": "OFER2647",
       "woo_id": null,
       "type": "simple",
-      "status": "publish",
+      "status": "draft",
       "name": "Oferta - Oferta Variada",
       "short_description": "Oferta de Mujer modelo Oferta Variada en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -18113,7 +18113,7 @@
       },
       "regular_price": "10000.00",
       "sale_price": "",
-      "stock": 217,
+      "stock": 213,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -18133,13 +18133,13 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "d11063e49085acee95ffbe5f17293c1f"
+      "data_hash": "1c685111432f160e0c608b42cf8ec1bc"
     },
     {
       "sku": "BAGG7841",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Baggy - Camu Cargo",
       "short_description": "Baggy de Mujer modelo Camu Cargo en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -18161,7 +18161,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 298,
+      "stock": 296,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -18260,13 +18260,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "61f2dfca50d5b135291cc0fef6274dc0"
+      "data_hash": "875b953f313f0f7ac6dbe224eca2b7a6"
     },
     {
       "sku": "WIDE7116",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Wide Leg - Wide Baggy Broche",
       "short_description": "Wide Leg de Mujer modelo Wide Baggy Broche en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -18387,13 +18387,13 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "6b94d83aec021fccfc463be33f48e1c1"
+      "data_hash": "9875af0ce349077249f1894875437a6a"
     },
     {
       "sku": "SHOR6321",
       "woo_id": null,
       "type": "variable",
-      "status": "publish",
+      "status": "draft",
       "name": "Short - Blanco Deflecado Con Lunar",
       "short_description": "Short de Mujer modelo Blanco Deflecado Con Lunar en estilo Tiro Bajo.",
       "description": "<p>Descubre la calidad y estilo de este producto.</p><br/><h4>Detalles del Producto</h4><ul><li><strong>Marca:</strong> MINOM OFICIAL</li><li><strong>Género:</strong> Mujer</li><li><strong>Material:</strong> Jeans Rigido</li><li><strong>Temporada:</strong> SIN-TEMPORADA</li><li><strong>Estilo:</strong> Tiro Bajo</li></ul>",
@@ -18415,7 +18415,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 330,
+      "stock": 329,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -18514,7 +18514,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "4458e49b541d9bd2c3d8649170aa1602"
+      "data_hash": "7425f6f248e2d21b534582d580d4ff4f"
     },
     {
       "sku": "WIDE5679",
@@ -18682,7 +18682,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 185,
+      "stock": 173,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -18781,7 +18781,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "5e75893bcac2e76c63116cfd1c3bb67e"
+      "data_hash": "b2935c6c60e5b4b9618240d13f4564eb"
     },
     {
       "sku": "POLL5767",
@@ -18809,7 +18809,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 238,
+      "stock": 235,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -18895,7 +18895,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "e7820e534a6297c2cb5d923c96b20c8f"
+      "data_hash": "e1e1bf6c1570f4df50946b5e92b20a58"
     },
     {
       "sku": "POLL3365",
@@ -19050,7 +19050,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 253,
+      "stock": 237,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -19162,7 +19162,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "a9300c128fa3cf8095e13635948cb662"
+      "data_hash": "e99e4fb466aa5eb57f0b6216cf4cdb75"
     },
     {
       "sku": "SHOR3276",
@@ -19190,7 +19190,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 338,
+      "stock": 337,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -19289,7 +19289,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "25a44ca3e13f805027aaa199a2808509"
+      "data_hash": "3bbbbae682fb53c4a3f0898bf8f1654c"
     },
     {
       "sku": "POLL8526",
@@ -19442,7 +19442,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 324,
+      "stock": 322,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -19541,7 +19541,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "41361a3ab69d27505ed43296bc849775"
+      "data_hash": "5e734b36d277fcdeb37b1b0ef7ac176e"
     },
     {
       "sku": "WIDE7854",
@@ -19569,7 +19569,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 493,
+      "stock": 490,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -19681,7 +19681,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "dbd3c67bfd12bd2d5090487d1ed256da"
+      "data_hash": "f3669eaa63be45642dfa1da32e739c2b"
     },
     {
       "sku": "WIDE8493",
@@ -19709,7 +19709,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 344,
+      "stock": 342,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -19808,7 +19808,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "fbc11e52c3965a08a1f5af37f0795bd5"
+      "data_hash": "a96618053f35805c5ca55673905e4bfe"
     },
     {
       "sku": "WIDE9767",
@@ -19836,7 +19836,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 200,
+      "stock": 198,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -19935,7 +19935,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "4ca788634a5b7298a7042f6418227f61"
+      "data_hash": "e0b243cfac8bcd09f43b0d503086e094"
     },
     {
       "sku": "POLL4141",
@@ -20090,7 +20090,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 188,
+      "stock": 186,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -20176,7 +20176,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "c310d0bb5ba081c77609c38676085781"
+      "data_hash": "63d99c8754c18a910b960f1c509ed21b"
     },
     {
       "sku": "BERM8853",
@@ -20344,7 +20344,7 @@
       },
       "regular_price": "21000.00",
       "sale_price": "",
-      "stock": 189,
+      "stock": 187,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -20364,7 +20364,7 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "bf32b2730c9325ae573dff102c5d51b4"
+      "data_hash": "4fb968b3739d91f7ddbfdc5107b4b3d6"
     },
     {
       "sku": "BERM4995",
@@ -20392,7 +20392,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 284,
+      "stock": 278,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -20491,7 +20491,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "65bf0cabf0f3d71adecf574bcc81fdb7"
+      "data_hash": "9020710720fe38f9fcd2589d3cbbb28f"
     },
     {
       "sku": "SHOR4495",
@@ -20519,7 +20519,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 191,
+      "stock": 189,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -20618,7 +20618,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "310892d82d1ea034f872c72ea3c3da54"
+      "data_hash": "d6abbfc61420e9cdc8328ae635523803"
     },
     {
       "sku": "TOP5804",
@@ -20696,5 +20696,5 @@
       "data_hash": "9ad4e60168f621394212c46ee411bb3b"
     }
   ],
-  "timestamp_ms": 1797230657555
+  "timestamp_ms": 1797317050834
 }
