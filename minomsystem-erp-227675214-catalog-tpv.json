@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T20:37:57.039Z",
-  "timestamp_ms": 1797367183728,
+  "generated_at": "2026-12-16T01:52:54.410Z",
+  "timestamp_ms": 1797386061923,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -2938,12 +2938,12 @@
       "categoryName": "Chupin",
       "parentCategory": "INDUMENTARIA",
       "brand": "MINOM OFICIAL",
-      "gender": "Mujer",
+      "gender": "MUJER",
       "season": "VERANO",
       "style": "Tiro Medio",
       "material": "",
-      "ageGroup": "Adulto",
-      "sizes": "Surtido,36,38,40,42,44,46",
+      "ageGroup": "ADULTOS",
+      "sizes": "Surtido, 36, 38, 40, 42, 44, 46",
       "colors": "Surtido",
       "image": "https://drive.google.com/thumbnail?id=1hQCy_r20zi3Qud0XCRTk40bhfxz_uHSj&sz=s600-rw",
       "variations": [
@@ -2960,6 +2960,90 @@
           "color": "Surtido",
           "size": "Surtido",
           "stock": 134
+        },
+        {
+          "variation_id": "PANT2841-Surtido-36-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "36",
+          "stock": 0
+        },
+        {
+          "variation_id": "PANT2841-Surtido-38-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "38",
+          "stock": 0
+        },
+        {
+          "variation_id": "PANT2841-Surtido-40-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "40",
+          "stock": 0
+        },
+        {
+          "variation_id": "PANT2841-Surtido-42-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "42",
+          "stock": 0
+        },
+        {
+          "variation_id": "PANT2841-Surtido-44-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "44",
+          "stock": 0
+        },
+        {
+          "variation_id": "PANT2841-Surtido-46-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "46",
+          "stock": 0
+        },
+        {
+          "variation_id": "PANT2841-Surtido-36-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "36",
+          "stock": 0
+        },
+        {
+          "variation_id": "PANT2841-Surtido-38-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "38",
+          "stock": 0
+        },
+        {
+          "variation_id": "PANT2841-Surtido-40-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "40",
+          "stock": 0
+        },
+        {
+          "variation_id": "PANT2841-Surtido-42-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "42",
+          "stock": 0
+        },
+        {
+          "variation_id": "PANT2841-Surtido-44-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "44",
+          "stock": 0
+        },
+        {
+          "variation_id": "PANT2841-Surtido-46-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "46",
+          "stock": 0
         }
       ],
       "prices": [
@@ -2994,7 +3078,7 @@
           "visible": false
         }
       ],
-      "lastUpdate": "2026-07-16T03:00:00.000Z",
+      "lastUpdate": "2026-12-16T01:51:30.936Z",
       "fecha_creacion": ""
     },
     {
