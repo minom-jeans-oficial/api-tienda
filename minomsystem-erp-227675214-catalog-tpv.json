@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T11:52:59.640Z",
-  "timestamp_ms": 1797422087095,
+  "generated_at": "2026-12-16T12:07:57.396Z",
+  "timestamp_ms": 1797422972289,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -1499,14 +1499,14 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 110
+          "stock": 109
         },
         {
           "variation_id": "CINT4721-Surtido-Surtido-MINOM ARGERICH",
           "store_id": "MINOM ARGERICH",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 0
+          "stock": -1
         }
       ],
       "prices": [
@@ -9367,7 +9367,7 @@
           "store_id": "MINOM ARGERICH",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 345
+          "stock": 344
         }
       ],
       "prices": [
@@ -11772,7 +11772,7 @@
           "store_id": "MINOM ARGERICH",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 347
+          "stock": 346
         }
       ],
       "prices": [
@@ -12523,7 +12523,7 @@
           "store_id": "MINOM ARGERICH",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 350
+          "stock": 349
         }
       ],
       "prices": [
