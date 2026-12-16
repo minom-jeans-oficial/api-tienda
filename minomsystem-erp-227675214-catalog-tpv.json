@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T15:52:54.606Z",
-  "timestamp_ms": 1797436512451,
+  "generated_at": "2026-12-16T16:07:55.747Z",
+  "timestamp_ms": 1797437401189,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -3462,7 +3462,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 165
+          "stock": 164
         },
         {
           "variation_id": "PANT3257-Surtido-Surtido-MINOM ARGERICH",
@@ -7147,7 +7147,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 179
+          "stock": 178
         },
         {
           "variation_id": "SHOR1274-Surtido-Surtido-MINOM ARGERICH",
@@ -9218,7 +9218,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 189
+          "stock": 188
         },
         {
           "variation_id": "SHOR9581-Surtido-Surtido-MINOM ARGERICH",
@@ -9360,7 +9360,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 196
+          "stock": 194
         },
         {
           "variation_id": "SHOR3447-Surtido-Surtido-MINOM ARGERICH",
@@ -12303,7 +12303,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 166
+          "stock": 164
         },
         {
           "variation_id": "SHOR8106-Surtido-Surtido-MINOM ARGERICH",
@@ -13277,7 +13277,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 261
+          "stock": 260
         },
         {
           "variation_id": "BERM4995-Surtido-Surtido-MINOM ARGERICH",
@@ -13442,6 +13442,57 @@
         }
       ],
       "lastUpdate": "2026-12-11T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "OFER7065",
+      "sku": "Ofer015",
+      "secondarySku": "Ofer015",
+      "model": "Short polleras",
+      "name": "Short polleras",
+      "price": 13000,
+      "minor_surcharge": 0,
+      "category": "Oferta",
+      "categoryName": "Oferta",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Rigido",
+      "ageGroup": "Teens",
+      "sizes": "Surtido",
+      "colors": "Surtido",
+      "image": "",
+      "variations": [
+        {
+          "variation_id": "OFER7065-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 200
+        },
+        {
+          "variation_id": "OFER7065-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 200
+        }
+      ],
+      "prices": [
+        {
+          "id": "OFER7065-Menor",
+          "variedad_id": "OFER7065-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 13000,
+          "precio_unitario": 13000,
+          "cantidad_minima": 1,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-16T03:00:00.000Z",
       "fecha_creacion": ""
     }
   ],
@@ -19216,6 +19267,18 @@
         "variedad": "Mayor",
         "precio": 10000,
         "precio_unitario": 10000,
+        "cantidad_minima": 1,
+        "visible": false
+      }
+    ],
+    "OFER7065": [
+      {
+        "id": "OFER7065-Menor",
+        "variedad_id": "OFER7065-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 13000,
+        "precio_unitario": 13000,
         "cantidad_minima": 1,
         "visible": false
       }
