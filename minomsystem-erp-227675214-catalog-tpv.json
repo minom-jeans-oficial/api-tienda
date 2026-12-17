@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T12:07:58.640Z",
-  "timestamp_ms": 1797509382515,
+  "generated_at": "2026-12-17T12:23:01.464Z",
+  "timestamp_ms": 1797510297858,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -1499,7 +1499,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 95
+          "stock": 94
         },
         {
           "variation_id": "CINT4721-Surtido-Surtido-MINOM ARGERICH",
@@ -7147,7 +7147,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 175
+          "stock": 174
         },
         {
           "variation_id": "SHOR1274-Surtido-Surtido-MINOM ARGERICH",
@@ -7644,7 +7644,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 252
+          "stock": 251
         },
         {
           "variation_id": "SHOR4839-Surtido-Surtido-MINOM ARGERICH",
@@ -8496,7 +8496,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 80
+          "stock": 79
         },
         {
           "variation_id": "TOP1511-Surtido-Surtido-MINOM ARGERICH",
@@ -10973,7 +10973,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 71
+          "stock": 70
         },
         {
           "variation_id": "SHOR3234-Surtido-Surtido-MINOM ARGERICH",
@@ -13493,6 +13493,57 @@
         }
       ],
       "lastUpdate": "2026-12-16T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "OFER2540",
+      "sku": "Ofer016",
+      "secondarySku": "Ofer016",
+      "model": "wide Lunar y Rayas",
+      "name": "wide Lunar y Rayas",
+      "price": 25000,
+      "minor_surcharge": 0,
+      "category": "Oferta",
+      "categoryName": "Oferta",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Rigido",
+      "ageGroup": "Teens",
+      "sizes": "Surtido",
+      "colors": "Surtido",
+      "image": "https://drive.google.com/thumbnail?id=1Z7jYRoiivxXkhBvDNGpMARbZWYfiByqu&sz=s600-rw",
+      "variations": [
+        {
+          "variation_id": "OFER2540-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 300
+        },
+        {
+          "variation_id": "OFER2540-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 300
+        }
+      ],
+      "prices": [
+        {
+          "id": "OFER2540-Menor",
+          "variedad_id": "OFER2540-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 25000,
+          "precio_unitario": 25000,
+          "cantidad_minima": 1,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-17T03:00:00.000Z",
       "fecha_creacion": ""
     }
   ],
@@ -19279,6 +19330,18 @@
         "variedad": "Menor",
         "precio": 13000,
         "precio_unitario": 13000,
+        "cantidad_minima": 1,
+        "visible": false
+      }
+    ],
+    "OFER2540": [
+      {
+        "id": "OFER2540-Menor",
+        "variedad_id": "OFER2540-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 25000,
+        "precio_unitario": 25000,
         "cantidad_minima": 1,
         "visible": false
       }
