@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T16:38:01.846Z",
-  "timestamp_ms": 1797525618870,
+  "generated_at": "2026-12-17T17:07:56.883Z",
+  "timestamp_ms": 1797527369993,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -1144,7 +1144,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 326
+          "stock": 325
         },
         {
           "variation_id": "BERM8322-Surtido-Surtido-MINOM ARGERICH",
@@ -7431,7 +7431,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 74
+          "stock": 73
         },
         {
           "variation_id": "SHOR4263-Surtido-Surtido-MINOM ARGERICH",
@@ -9502,7 +9502,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 67
+          "stock": 66
         },
         {
           "variation_id": "BERM7472-Surtido-Surtido-MINOM ARGERICH",
@@ -9644,7 +9644,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 71
+          "stock": 70
         },
         {
           "variation_id": "BERM6803-Surtido-Surtido-MINOM ARGERICH",
@@ -10425,7 +10425,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 202
+          "stock": 201
         },
         {
           "variation_id": "OFER9718-Surtido-Surtido-MINOM ARGERICH",
@@ -12303,7 +12303,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 150
+          "stock": 148
         },
         {
           "variation_id": "SHOR8106-Surtido-Surtido-MINOM ARGERICH",
@@ -13277,7 +13277,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 245
+          "stock": 243
         },
         {
           "variation_id": "BERM4995-Surtido-Surtido-MINOM ARGERICH",
@@ -13470,7 +13470,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 178
+          "stock": 176
         },
         {
           "variation_id": "OFER7065-Surtido-Surtido-MINOM ARGERICH",
@@ -13521,7 +13521,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 292
+          "stock": 289
         },
         {
           "variation_id": "OFER2540-Surtido-Surtido-MINOM ARGERICH",
@@ -13539,6 +13539,57 @@
           "variedad": "Menor",
           "precio": 25000,
           "precio_unitario": 25000,
+          "cantidad_minima": 1,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-17T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "OFER8313",
+      "sku": "Ofer017",
+      "secondarySku": "Ofer017",
+      "model": "Brillos Recto",
+      "name": "Brillos Recto",
+      "price": 29000,
+      "minor_surcharge": 0,
+      "category": "Oferta",
+      "categoryName": "Oferta",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "INVIERNO",
+      "style": "Tiro Bajo",
+      "material": "Jeans Rigido",
+      "ageGroup": "Teens",
+      "sizes": "Surtido",
+      "colors": "Surtido",
+      "image": "https://drive.google.com/thumbnail?id=14t8f9ZXCtUckfksiAaSmh9hmhXzXitDm&sz=s600-rw",
+      "variations": [
+        {
+          "variation_id": "OFER8313-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 50
+        },
+        {
+          "variation_id": "OFER8313-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 50
+        }
+      ],
+      "prices": [
+        {
+          "id": "OFER8313-Menor",
+          "variedad_id": "OFER8313-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 29000,
+          "precio_unitario": 29000,
           "cantidad_minima": 1,
           "visible": false
         }
@@ -19342,6 +19393,18 @@
         "variedad": "Menor",
         "precio": 25000,
         "precio_unitario": 25000,
+        "cantidad_minima": 1,
+        "visible": false
+      }
+    ],
+    "OFER8313": [
+      {
+        "id": "OFER8313-Menor",
+        "variedad_id": "OFER8313-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 29000,
+        "precio_unitario": 29000,
         "cantidad_minima": 1,
         "visible": false
       }
