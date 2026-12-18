@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T15:07:57.758Z",
-  "timestamp_ms": 1797606565879,
+  "generated_at": "2026-12-18T15:23:13.443Z",
+  "timestamp_ms": 1797607493400,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -1428,7 +1428,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 237
+          "stock": 236
         },
         {
           "variation_id": "CINT4155-Surtido-Surtido-MINOM ARGERICH",
@@ -3462,7 +3462,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 162
+          "stock": 161
         },
         {
           "variation_id": "PANT3257-Surtido-Surtido-MINOM ARGERICH",
@@ -4591,7 +4591,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 118
+          "stock": 117
         },
         {
           "variation_id": "PANT5258-Surtido-Surtido-MINOM ARGERICH",
@@ -7147,7 +7147,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 164
+          "stock": 163
         },
         {
           "variation_id": "SHOR1274-Surtido-Surtido-MINOM ARGERICH",
@@ -7431,7 +7431,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 66
+          "stock": 64
         },
         {
           "variation_id": "SHOR4263-Surtido-Surtido-MINOM ARGERICH",
@@ -7928,7 +7928,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 162
+          "stock": 161
         },
         {
           "variation_id": "SHOR5970-Surtido-Surtido-MINOM ARGERICH",
@@ -9360,7 +9360,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 147
+          "stock": 146
         },
         {
           "variation_id": "SHOR3447-Surtido-Surtido-MINOM ARGERICH",
@@ -10141,7 +10141,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 294
+          "stock": 293
         },
         {
           "variation_id": "SHOR5755-Surtido-Surtido-MINOM ARGERICH",
@@ -12658,7 +12658,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 332
+          "stock": 331
         },
         {
           "variation_id": "POLL8526-Surtido-Surtido-MINOM ARGERICH",
@@ -13595,6 +13595,77 @@
         }
       ],
       "lastUpdate": "2026-12-17T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "BAGG1489",
+      "sku": "Bagg018",
+      "secondarySku": "Bagg018",
+      "model": "Elastico",
+      "name": "Elastico",
+      "price": 23000,
+      "minor_surcharge": 0,
+      "category": "Baggy",
+      "categoryName": "Baggy",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Rigido",
+      "ageGroup": "Teens",
+      "sizes": "Surtido,34,36,38,40,42,44,46",
+      "colors": "Surtido",
+      "image": "",
+      "variations": [
+        {
+          "variation_id": "BAGG1489-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 250
+        },
+        {
+          "variation_id": "BAGG1489-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 250
+        }
+      ],
+      "prices": [
+        {
+          "id": "BAGG1489-Mayor",
+          "variedad_id": "BAGG1489-Mayor",
+          "nombre": "Mayor",
+          "variedad": "Mayor",
+          "precio": 23000,
+          "precio_unitario": 23000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "BAGG1489-Menor",
+          "variedad_id": "BAGG1489-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 28000,
+          "precio_unitario": 28000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "BAGG1489-Curva",
+          "variedad_id": "BAGG1489-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 21000,
+          "precio_unitario": 21000,
+          "cantidad_minima": 7,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-18T03:00:00.000Z",
       "fecha_creacion": ""
     }
   ],
@@ -19406,6 +19477,38 @@
         "precio": 29000,
         "precio_unitario": 29000,
         "cantidad_minima": 1,
+        "visible": false
+      }
+    ],
+    "BAGG1489": [
+      {
+        "id": "BAGG1489-Mayor",
+        "variedad_id": "BAGG1489-Mayor",
+        "nombre": "Mayor",
+        "variedad": "Mayor",
+        "precio": 23000,
+        "precio_unitario": 23000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "BAGG1489-Menor",
+        "variedad_id": "BAGG1489-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 28000,
+        "precio_unitario": 28000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "BAGG1489-Curva",
+        "variedad_id": "BAGG1489-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 21000,
+        "precio_unitario": 21000,
+        "cantidad_minima": 7,
         "visible": false
       }
     ]
