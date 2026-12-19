@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T20:22:54.142Z",
-  "timestamp_ms": 1797625492230,
+  "generated_at": "2026-12-19T11:08:06.397Z",
+  "timestamp_ms": 1797678564519,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -79,7 +79,7 @@
         "saleMode": "MANUAL",
         "allowNegativeStock": true,
         "ticketFormat": "Formato Texto Plano",
-        "printerIp": "192.168.0.8",
+        "printerIp": "192.168.0.6",
         "puntoVentaAfip": 0,
         "facturacionHabilitada": false,
         "afipUserToken": "",
