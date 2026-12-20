@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T12:52:58.048Z",
-  "timestamp_ms": 1797771261153,
+  "generated_at": "2026-12-20T13:08:00.226Z",
+  "timestamp_ms": 1797772189415,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -7928,7 +7928,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 121
+          "stock": 120
         },
         {
           "variation_id": "SHOR5970-Surtido-Surtido-MINOM ARGERICH",
@@ -8893,7 +8893,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 225
+          "stock": 224
         },
         {
           "variation_id": "TOP3570-Surtido-Surtido-MINOM ARGERICH",
@@ -9218,7 +9218,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 173
+          "stock": 171
         },
         {
           "variation_id": "SHOR9581-Surtido-Surtido-MINOM ARGERICH",
@@ -12232,7 +12232,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 353
+          "stock": 352
         },
         {
           "variation_id": "WIDE5679-Surtido-Surtido-MINOM ARGERICH",
@@ -13829,8 +13829,23 @@
       "ageGroup": "Teens",
       "sizes": "Surtido,34,36,38,40,42,44",
       "colors": "Surtido",
-      "image": "",
-      "variations": [],
+      "image": "https://drive.google.com/thumbnail?id=1KEmRkpOL5jSRyWKAQTk8MvhDaQA3LEz5&sz=s600-rw",
+      "variations": [
+        {
+          "variation_id": "SHOR9180-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 350
+        },
+        {
+          "variation_id": "SHOR9180-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 350
+        }
+      ],
       "prices": [
         {
           "id": "SHOR9180-Mayor",
