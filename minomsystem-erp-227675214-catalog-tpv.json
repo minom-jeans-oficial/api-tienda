@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T12:23:08.203Z",
-  "timestamp_ms": 1797769458207,
+  "generated_at": "2026-12-20T12:52:58.048Z",
+  "timestamp_ms": 1797771261153,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -1794,7 +1794,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 135
+          "stock": 134
         },
         {
           "variation_id": "OFER2503-Surtido-Surtido-MINOM ARGERICH",
@@ -6863,7 +6863,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 134
+          "stock": 133
         },
         {
           "variation_id": "POLL3404-Surtido-Surtido-MINOM ARGERICH",
@@ -7147,7 +7147,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 149
+          "stock": 147
         },
         {
           "variation_id": "SHOR1274-Surtido-Surtido-MINOM ARGERICH",
@@ -7431,7 +7431,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 36
+          "stock": 35
         },
         {
           "variation_id": "SHOR4263-Surtido-Surtido-MINOM ARGERICH",
@@ -7786,7 +7786,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 36
+          "stock": 35
         },
         {
           "variation_id": "SHOR5537-Surtido-Surtido-MINOM ARGERICH",
@@ -9360,7 +9360,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 97
+          "stock": 96
         },
         {
           "variation_id": "SHOR3447-Surtido-Surtido-MINOM ARGERICH",
@@ -10141,7 +10141,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 285
+          "stock": 284
         },
         {
           "variation_id": "SHOR5755-Surtido-Surtido-MINOM ARGERICH",
@@ -11399,7 +11399,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 105
+          "stock": 104
         },
         {
           "variation_id": "POLL8145-Surtido-Surtido-MINOM ARGERICH",
@@ -12019,7 +12019,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 292
+          "stock": 291
         },
         {
           "variation_id": "BAGG7841-Surtido-Surtido-MINOM ARGERICH",
@@ -12587,7 +12587,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 309
+          "stock": 308
         },
         {
           "variation_id": "SHOR3276-Surtido-Surtido-MINOM ARGERICH",
@@ -12729,7 +12729,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 285
+          "stock": 284
         },
         {
           "variation_id": "POLL2907-Surtido-Surtido-MINOM ARGERICH",
@@ -13470,7 +13470,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 163
+          "stock": 162
         },
         {
           "variation_id": "OFER7065-Surtido-Surtido-MINOM ARGERICH",
@@ -13808,6 +13808,62 @@
         }
       ],
       "lastUpdate": "2026-12-18T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "SHOR9180",
+      "sku": "Shor042",
+      "secondarySku": "Shor042",
+      "model": "Camu Tapa Bolsillo",
+      "name": "Camu Tapa Bolsillo",
+      "price": 18000,
+      "minor_surcharge": 0,
+      "category": "Short",
+      "categoryName": "Short",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Rigido",
+      "ageGroup": "Teens",
+      "sizes": "Surtido,34,36,38,40,42,44",
+      "colors": "Surtido",
+      "image": "",
+      "variations": [],
+      "prices": [
+        {
+          "id": "SHOR9180-Mayor",
+          "variedad_id": "SHOR9180-Mayor",
+          "nombre": "Mayor",
+          "variedad": "Mayor",
+          "precio": 18000,
+          "precio_unitario": 18000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "SHOR9180-Menor",
+          "variedad_id": "SHOR9180-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 23000,
+          "precio_unitario": 23000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "SHOR9180-Curva",
+          "variedad_id": "SHOR9180-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 16000,
+          "precio_unitario": 16000,
+          "cantidad_minima": 6,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-20T03:00:00.000Z",
       "fecha_creacion": ""
     }
   ],
@@ -19715,6 +19771,38 @@
         "precio": 23000,
         "precio_unitario": 23000,
         "cantidad_minima": 7,
+        "visible": false
+      }
+    ],
+    "SHOR9180": [
+      {
+        "id": "SHOR9180-Mayor",
+        "variedad_id": "SHOR9180-Mayor",
+        "nombre": "Mayor",
+        "variedad": "Mayor",
+        "precio": 18000,
+        "precio_unitario": 18000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "SHOR9180-Menor",
+        "variedad_id": "SHOR9180-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 23000,
+        "precio_unitario": 23000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "SHOR9180-Curva",
+        "variedad_id": "SHOR9180-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 16000,
+        "precio_unitario": 16000,
+        "cantidad_minima": 6,
         "visible": false
       }
     ]
