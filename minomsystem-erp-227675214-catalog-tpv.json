@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T16:22:55.673Z",
-  "timestamp_ms": 1798043085995,
+  "generated_at": "2026-12-23T16:37:57.001Z",
+  "timestamp_ms": 1798043946311,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -1896,7 +1896,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 3
+          "stock": 1
         },
         {
           "variation_id": "OFER6488-Surtido-Surtido-MINOM ARGERICH",
@@ -3391,7 +3391,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 123
+          "stock": 122
         },
         {
           "variation_id": "PANT3236-Surtido-Surtido-MINOM ARGERICH",
@@ -7431,7 +7431,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 557
+          "stock": 556
         },
         {
           "variation_id": "SHOR4263-Surtido-Surtido-MINOM ARGERICH",
@@ -7928,7 +7928,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 45
+          "stock": 43
         },
         {
           "variation_id": "SHOR5970-Surtido-Surtido-MINOM ARGERICH",
@@ -9218,7 +9218,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 138
+          "stock": 137
         },
         {
           "variation_id": "SHOR9581-Surtido-Surtido-MINOM ARGERICH",
@@ -10425,7 +10425,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 158
+          "stock": 155
         },
         {
           "variation_id": "OFER9718-Surtido-Surtido-MINOM ARGERICH",
@@ -12587,7 +12587,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 303
+          "stock": 302
         },
         {
           "variation_id": "SHOR3276-Surtido-Surtido-MINOM ARGERICH",
@@ -13348,7 +13348,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 168
+          "stock": 167
         },
         {
           "variation_id": "SHOR4495-Surtido-Surtido-MINOM ARGERICH",
@@ -13879,6 +13879,57 @@
         }
       ],
       "lastUpdate": "2026-12-20T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "OFER8085",
+      "sku": "Ofer018",
+      "secondarySku": "Ofer018",
+      "model": "Elastizado celeste con Botones",
+      "name": "Elastizado celeste con Botones",
+      "price": 25000,
+      "minor_surcharge": 0,
+      "category": "Oferta",
+      "categoryName": "Oferta",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "MINOM OFICIAL",
+      "gender": "Mujer",
+      "season": "SIN-TEMPORADA",
+      "style": "Tiro Bajo",
+      "material": "Jeans Elastizado",
+      "ageGroup": "Teens",
+      "sizes": "Surtido",
+      "colors": "Surtido",
+      "image": "",
+      "variations": [
+        {
+          "variation_id": "OFER8085-Surtido-Surtido-MINOM OFICIAL",
+          "store_id": "MINOM OFICIAL",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 350
+        },
+        {
+          "variation_id": "OFER8085-Surtido-Surtido-MINOM ARGERICH",
+          "store_id": "MINOM ARGERICH",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 350
+        }
+      ],
+      "prices": [
+        {
+          "id": "OFER8085-Menor",
+          "variedad_id": "OFER8085-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 25000,
+          "precio_unitario": 25000,
+          "cantidad_minima": 1,
+          "visible": false
+        }
+      ],
+      "lastUpdate": "2026-12-23T03:00:00.000Z",
       "fecha_creacion": ""
     }
   ],
@@ -19818,6 +19869,18 @@
         "precio": 16000,
         "precio_unitario": 16000,
         "cantidad_minima": 6,
+        "visible": false
+      }
+    ],
+    "OFER8085": [
+      {
+        "id": "OFER8085-Menor",
+        "variedad_id": "OFER8085-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 25000,
+        "precio_unitario": 25000,
+        "cantidad_minima": 1,
         "visible": false
       }
     ]
