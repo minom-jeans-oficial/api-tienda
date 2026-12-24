@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T11:37:58.829Z",
-  "timestamp_ms": 1798112361141,
+  "generated_at": "2026-12-24T11:52:57.296Z",
+  "timestamp_ms": 1798113276593,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -79,7 +79,7 @@
         "saleMode": "MANUAL",
         "allowNegativeStock": true,
         "ticketFormat": "Formato Texto Plano",
-        "printerIp": "192.168.0.6",
+        "printerIp": "192.168.0.12",
         "puntoVentaAfip": 0,
         "facturacionHabilitada": false,
         "afipUserToken": "",
@@ -1499,7 +1499,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 12
+          "stock": 11
         },
         {
           "variation_id": "CINT4721-Surtido-Surtido-MINOM ARGERICH",
@@ -8496,7 +8496,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 58
+          "stock": 57
         },
         {
           "variation_id": "TOP1511-Surtido-Surtido-MINOM ARGERICH",
@@ -11765,7 +11765,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 299
+          "stock": 298
         },
         {
           "variation_id": "SHOR6577-Surtido-Surtido-MINOM ARGERICH",
@@ -11836,7 +11836,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 248
+          "stock": 247
         },
         {
           "variation_id": "PESC4073-Surtido-Surtido-MINOM ARGERICH",
@@ -12374,7 +12374,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 161
+          "stock": 160
         },
         {
           "variation_id": "POLL5767-Surtido-Surtido-MINOM ARGERICH",
