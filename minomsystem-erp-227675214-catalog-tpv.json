@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T13:07:57.708Z",
-  "timestamp_ms": 1798117763065,
+  "generated_at": "2026-12-24T13:22:54.309Z",
+  "timestamp_ms": 1798118743390,
   "stores": {
     "MINOM OFICIAL": {
       "name": "MINOM OFICIAL",
@@ -1896,7 +1896,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": -5
+          "stock": -6
         },
         {
           "variation_id": "OFER6488-Surtido-Surtido-MINOM ARGERICH",
@@ -6843,7 +6843,7 @@
       "secondarySku": "Poll003",
       "model": "Negro",
       "name": "Negro",
-      "price": 16000,
+      "price": 18000,
       "minor_surcharge": 0,
       "category": "Pollera",
       "categoryName": "Pollera",
@@ -6863,7 +6863,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 114
+          "stock": 113
         },
         {
           "variation_id": "POLL3404-Surtido-Surtido-MINOM ARGERICH",
@@ -6879,8 +6879,8 @@
           "variedad_id": "POLL3404-Mayor",
           "nombre": "Mayor",
           "variedad": "Mayor",
-          "precio": 16000,
-          "precio_unitario": 16000,
+          "precio": 18000,
+          "precio_unitario": 18000,
           "cantidad_minima": 1,
           "visible": false
         },
@@ -6889,8 +6889,8 @@
           "variedad_id": "POLL3404-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 21000,
-          "precio_unitario": 21000,
+          "precio": 23000,
+          "precio_unitario": 23000,
           "cantidad_minima": 1,
           "visible": false
         },
@@ -6899,13 +6899,13 @@
           "variedad_id": "POLL3404-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
-          "precio": 14000,
-          "precio_unitario": 14000,
+          "precio": 16000,
+          "precio_unitario": 16000,
           "cantidad_minima": 6,
           "visible": false
         }
       ],
-      "lastUpdate": "2026-10-14T03:00:00.000Z",
+      "lastUpdate": "2026-12-24T03:00:00.000Z",
       "fecha_creacion": ""
     },
     {
@@ -7147,7 +7147,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 99
+          "stock": 98
         },
         {
           "variation_id": "SHOR1274-Surtido-Surtido-MINOM ARGERICH",
@@ -7402,7 +7402,7 @@
           "visible": false
         }
       ],
-      "lastUpdate": "2026-11-11T03:00:00.000Z",
+      "lastUpdate": "2026-12-24T03:00:00.000Z",
       "fecha_creacion": ""
     },
     {
@@ -7928,7 +7928,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 35
+          "stock": 34
         },
         {
           "variation_id": "SHOR5970-Surtido-Surtido-MINOM ARGERICH",
@@ -9147,7 +9147,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 144
+          "stock": 143
         },
         {
           "variation_id": "SHOR6335-Surtido-Surtido-MINOM ARGERICH",
@@ -10547,7 +10547,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 204
+          "stock": 203
         },
         {
           "variation_id": "SHOR4055-Surtido-Surtido-MINOM ARGERICH",
@@ -11399,7 +11399,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 69
+          "stock": 67
         },
         {
           "variation_id": "POLL8145-Surtido-Surtido-MINOM ARGERICH",
@@ -12658,7 +12658,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 314
+          "stock": 313
         },
         {
           "variation_id": "POLL8526-Surtido-Surtido-MINOM ARGERICH",
@@ -12729,7 +12729,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 252
+          "stock": 251
         },
         {
           "variation_id": "POLL2907-Surtido-Surtido-MINOM ARGERICH",
@@ -13470,7 +13470,7 @@
           "store_id": "MINOM OFICIAL",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 149
+          "stock": 147
         },
         {
           "variation_id": "OFER7065-Surtido-Surtido-MINOM ARGERICH",
@@ -17126,8 +17126,8 @@
         "variedad_id": "POLL3404-Mayor",
         "nombre": "Mayor",
         "variedad": "Mayor",
-        "precio": 16000,
-        "precio_unitario": 16000,
+        "precio": 18000,
+        "precio_unitario": 18000,
         "cantidad_minima": 1,
         "visible": false
       },
@@ -17136,8 +17136,8 @@
         "variedad_id": "POLL3404-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 21000,
-        "precio_unitario": 21000,
+        "precio": 23000,
+        "precio_unitario": 23000,
         "cantidad_minima": 1,
         "visible": false
       },
@@ -17146,8 +17146,8 @@
         "variedad_id": "POLL3404-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
-        "precio": 14000,
-        "precio_unitario": 14000,
+        "precio": 16000,
+        "precio_unitario": 16000,
         "cantidad_minima": 6,
         "visible": false
       }
