@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T06:44:06.675Z",
-  "generation_ms": 4158,
+  "generated_at": "2027-01-01T06:44:02.361Z",
+  "generation_ms": 2929,
   "store_mode": "MENOR_WEB_MAYOR_WA",
   "total_products": 196,
   "skipped_no_publicar": 0,
   "build_errors": 0,
-  "feed_hash": "de6ed180c1a25426ea1ad385696bc54b",
+  "feed_hash": "00e5fdd72f7661755a02b00512434ff2",
   "products": [
     {
       "sku": "BAGG3524",
@@ -288,7 +288,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 226,
+      "stock": 225,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -387,7 +387,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "c4cd924ecd2190a1867337f3e23762cf"
+      "data_hash": "906204a05fab14e6c7eb9ca5c17c9db8"
     },
     {
       "sku": "BERM1844",
@@ -555,7 +555,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 199,
+      "stock": 197,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -667,7 +667,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "900d1a6faa86d26c43b4e3e5ffe89379"
+      "data_hash": "4fa949731e3420201eb7af5b4273a4df"
     },
     {
       "sku": "BERM3677",
@@ -947,7 +947,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 273,
+      "stock": 269,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -1046,7 +1046,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "cf9b4ac27a9e641289182bffc9b9ca94"
+      "data_hash": "7783832d9652a7fec30db558056aa739"
     },
     {
       "sku": "BERM7459",
@@ -1074,7 +1074,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 154,
+      "stock": 152,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -1186,7 +1186,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "e000e9e0b51e4932910e6688e9163eb4"
+      "data_hash": "f75c2b45e02accd7fff1edbe430a26d6"
     },
     {
       "sku": "BERM8322",
@@ -1214,7 +1214,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 301,
+      "stock": 300,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -1326,7 +1326,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "ff2c16f313cbb7cbbff3f3d108e64de1"
+      "data_hash": "c4092725fb235c511e14115d4117a0aa"
     },
     {
       "sku": "BERM8703",
@@ -1354,7 +1354,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 274,
+      "stock": 273,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -1453,7 +1453,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "cbdcb4698c516a546e90d2fdbe2b16ed"
+      "data_hash": "d223d9c522e233ec58ef2280f8facebd"
     },
     {
       "sku": "CAMP1837",
@@ -1575,7 +1575,7 @@
       },
       "regular_price": "20000.00",
       "sale_price": "",
-      "stock": 229,
+      "stock": 228,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -1595,7 +1595,7 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "c0796722b44ec6dfe4075ec8ff7114d9"
+      "data_hash": "f1235bf2f26afff1b2450c435f761144"
     },
     {
       "sku": "CINT4721",
@@ -1623,7 +1623,7 @@
       },
       "regular_price": "17000.00",
       "sale_price": "",
-      "stock": 287,
+      "stock": 284,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -1643,7 +1643,7 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "bc07d91500ca0acf96280d050414e036"
+      "data_hash": "c02e6702ac227d6a88ecdad9b58c31de"
     },
     {
       "sku": "CINT6072",
@@ -1959,7 +1959,7 @@
       },
       "regular_price": "25000.00",
       "sale_price": "",
-      "stock": 255,
+      "stock": 246,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -1979,7 +1979,7 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "ea02c27774db586e03844910b95cce97"
+      "data_hash": "5c20386d9c623a5d75ca486c2026e6ad"
     },
     {
       "sku": "OFER6855",
@@ -2007,7 +2007,7 @@
       },
       "regular_price": "20000.00",
       "sale_price": "",
-      "stock": 306,
+      "stock": 303,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -2027,7 +2027,7 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "c349a716023f3c985193af44bd5471f8"
+      "data_hash": "aa01434f0cb733e71c7d25200bda449b"
     },
     {
       "sku": "OFER8592",
@@ -2103,7 +2103,7 @@
       },
       "regular_price": "15000.00",
       "sale_price": "",
-      "stock": 120,
+      "stock": 119,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -2123,7 +2123,7 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "96350092bd85c5123757439db554d642"
+      "data_hash": "139661b385d760304130cd877b8ec8ab"
     },
     {
       "sku": "OXFO4560",
@@ -9143,7 +9143,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 26,
+      "stock": 25,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -9242,7 +9242,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "e9c7477eb28cea010eb588484f4038fe"
+      "data_hash": "4827519dfa759068372274fe76c0fe1f"
     },
     {
       "sku": "PANT9048",
@@ -9523,7 +9523,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 43,
+      "stock": 42,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -9622,7 +9622,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "17f57d4d7895e553b8c07bb1648db078"
+      "data_hash": "daf148424c33e7f81da8baf9e46623e4"
     },
     {
       "sku": "PANT9288",
@@ -10087,7 +10087,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 75,
+      "stock": 73,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -10186,7 +10186,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "1c3b10c9b5e65c14d4bd21f331000d4b"
+      "data_hash": "8b16b04e0c1ba89c386f16b258f51c65"
     },
     {
       "sku": "POLL4943",
@@ -10529,7 +10529,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 38,
+      "stock": 31,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -10615,7 +10615,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "d0d55bc1185dd84ff1ca3e7bb173e073"
+      "data_hash": "c2f7e9719ab2477fbe785c293139e829"
     },
     {
       "sku": "SHOR1716",
@@ -10643,7 +10643,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 268,
+      "stock": 266,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -10729,7 +10729,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "dff6a13751d9ce2270ede880fc917033"
+      "data_hash": "49649dc550cf211d51c35d00ed9a141d"
     },
     {
       "sku": "SHOR2510",
@@ -10755,7 +10755,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 303,
+      "stock": 302,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -10867,7 +10867,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "d7ae7cb05affd044fc37f4908f91b4b3"
+      "data_hash": "f41e3e502314b2ecfb2fda1078e716a0"
     },
     {
       "sku": "SHOR3989",
@@ -10895,7 +10895,7 @@
       },
       "regular_price": "23000.00",
       "sale_price": "",
-      "stock": 341,
+      "stock": 338,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -10915,7 +10915,7 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "e2f54ecc8408732cb499f7321972c0ee"
+      "data_hash": "da5544fc79f244bed508c3a8001973ab"
     },
     {
       "sku": "SHOR4263",
@@ -10943,7 +10943,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 462,
+      "stock": 456,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -11042,7 +11042,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "02ca37eb376b4fd3530f3e5b3c39bded"
+      "data_hash": "825b9c657a815e6e2b3684afcd2bdd9b"
     },
     {
       "sku": "SHOR4641",
@@ -11182,7 +11182,7 @@
       },
       "regular_price": "20000.00",
       "sale_price": "",
-      "stock": 209,
+      "stock": 206,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -11202,7 +11202,7 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "5dd556e4d90ba9f0a7dfe09f81a673e2"
+      "data_hash": "cf5827c8cc0f92fdfdb157428554093d"
     },
     {
       "sku": "SHOR4839",
@@ -11646,7 +11646,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 307,
+      "stock": 302,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -11745,7 +11745,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "bd33cea255b78189952343450d04ce73"
+      "data_hash": "ca65e859f98307d8db4c9ecc58ee4402"
     },
     {
       "sku": "SHOR6388",
@@ -12152,7 +12152,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 215,
+      "stock": 214,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -12251,7 +12251,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "f252541fc22da127ab12aa5ab93fdc71"
+      "data_hash": "52e61a54185721aafbf1d62e60ef45a3"
     },
     {
       "sku": "SHOR7836",
@@ -12279,7 +12279,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 59,
+      "stock": 52,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -12378,7 +12378,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "ab5a40734ed7ebf8a7236bc5fdfa07b7"
+      "data_hash": "498343bd1ff290e3e7683b91247f21da"
     },
     {
       "sku": "SHOR8812",
@@ -12883,7 +12883,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 207,
+      "stock": 206,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -12982,7 +12982,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "b43cfaa6dc5f628950b7fc5729143d02"
+      "data_hash": "7dc8c2f6f6681aa65c2760bea2051eaa"
     },
     {
       "sku": "WIDE5209",
@@ -13544,7 +13544,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 68,
+      "stock": 66,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -13643,7 +13643,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "0848d4910779a5cb91b2264e48f7e0a8"
+      "data_hash": "53476d1fa07911882e7e17e60dc864e0"
     },
     {
       "sku": "SHOR2304",
@@ -13671,7 +13671,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 242,
+      "stock": 240,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -13770,7 +13770,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "116366117dfb5a03e8308a20aa6cd931"
+      "data_hash": "d5a896f64c69130fa26e9ba8b611094c"
     },
     {
       "sku": "SHOR3447",
@@ -13798,7 +13798,7 @@
       },
       "regular_price": "23000.00",
       "sale_price": "",
-      "stock": 6,
+      "stock": 5,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -13818,7 +13818,7 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "33ce989a68cf1bb662ce5dc58b19cae1"
+      "data_hash": "44d37edd856c3c2b23cb3d75cf88f833"
     },
     {
       "sku": "WIDE8605",
@@ -15073,7 +15073,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 253,
+      "stock": 252,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -15172,7 +15172,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "dc031cc4402dae30e01fc04cf57df545"
+      "data_hash": "a10dc47af12554f5dd64409276c04235"
     },
     {
       "sku": "SHOR8131",
@@ -15200,7 +15200,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 245,
+      "stock": 243,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -15299,7 +15299,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "14b042f740f955e2b95370137afa3558"
+      "data_hash": "400ecb4e398d6a30ce2da965997f6024"
     },
     {
       "sku": "SHOR6163",
@@ -15527,7 +15527,7 @@
       },
       "regular_price": "15000.00",
       "sale_price": "",
-      "stock": 128,
+      "stock": 125,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -15547,7 +15547,7 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "f5c1b7a8d0c68ddd1364e8d1566357e0"
+      "data_hash": "7d3a3ae34a32d5650fe9a66e985d9be4"
     },
     {
       "sku": "SHOR7949",
@@ -15689,7 +15689,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 199,
+      "stock": 198,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -15788,7 +15788,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "2d536f9529d54ca0adfe9d9123747271"
+      "data_hash": "c8b6c30a6111cab93596be5be1757df4"
     },
     {
       "sku": "SHOR3514",
@@ -16311,7 +16311,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 191,
+      "stock": 186,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -16410,7 +16410,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "313393b283b4a4faed319d5e6c054387"
+      "data_hash": "a560c8834fb1878192bc7eeb555d11d1"
     },
     {
       "sku": "SHOR3234",
@@ -16438,7 +16438,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 42,
+      "stock": 40,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -16537,7 +16537,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "bb04faded0fd7dcc66379bec74a5c67a"
+      "data_hash": "ed4cdd96eff1a71b4c992b371fc95194"
     },
     {
       "sku": "WIDE2097",
@@ -16819,7 +16819,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 85,
+      "stock": 84,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -16918,7 +16918,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "397423b79b3390540c375b4c9f724525"
+      "data_hash": "aae99c382166966cf4f0f4e582d95a6b"
     },
     {
       "sku": "SHOR6239",
@@ -17071,7 +17071,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 291,
+      "stock": 290,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -17196,7 +17196,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "6b0f762e618b7aa204646aca227708c3"
+      "data_hash": "b5b8e52c1fef2cb2de05575f65df49ff"
     },
     {
       "sku": "POLL8145",
@@ -17673,7 +17673,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 274,
+      "stock": 273,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -17772,7 +17772,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "800cfe208e528708b9df4835e1441c85"
+      "data_hash": "889066619366c3a3ef5b5d9a2b0b57a6"
     },
     {
       "sku": "SHOR6577",
@@ -17951,7 +17951,7 @@
       },
       "regular_price": "27000.00",
       "sale_price": "",
-      "stock": 245,
+      "stock": 244,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -17971,7 +17971,7 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "30ac64e1415b6b44b74014e2e9036ec2"
+      "data_hash": "e8986db0f691a09ee9be564f73c4dee5"
     },
     {
       "sku": "BERM8158",
@@ -18113,7 +18113,7 @@
       },
       "regular_price": "10000.00",
       "sale_price": "",
-      "stock": 148,
+      "stock": 145,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -18133,7 +18133,7 @@
         "_orden_talles_categoria": "Surtido"
       },
       "variations": [],
-      "data_hash": "c7e1be8c6a0af2e2593227eb9dc0495a"
+      "data_hash": "1a6418429dcb150eb74da1ad5d13ba1f"
     },
     {
       "sku": "BAGG7841",
@@ -19050,7 +19050,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 194,
+      "stock": 191,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -19162,7 +19162,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "9df7ce3347ea57a6245772714fe6b9eb"
+      "data_hash": "5fb922cce0431e2b6810743b73532646"
     },
     {
       "sku": "SHOR3276",
@@ -19442,7 +19442,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 228,
+      "stock": 226,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -19541,7 +19541,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "db0974c1d2b46d82bfd53309d75504e6"
+      "data_hash": "d166b5c780d28d9326a853a37cf569d3"
     },
     {
       "sku": "WIDE7854",
@@ -19569,7 +19569,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 466,
+      "stock": 464,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -19681,7 +19681,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "ec71295dac9c7772c43093b6cd0de1ac"
+      "data_hash": "118bbdb53162f89428ef54307cec24d8"
     },
     {
       "sku": "WIDE8493",
@@ -20344,7 +20344,7 @@
       },
       "regular_price": "21000.00",
       "sale_price": "",
-      "stock": 115,
+      "stock": 111,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -20364,7 +20364,7 @@
         "_orden_talles_categoria": "Surtido,34,36,38,40,42,44,46,48"
       },
       "variations": [],
-      "data_hash": "257d7f60c9e99d0c967fa3a0fc002d43"
+      "data_hash": "50015731b731591874d09249d80947ff"
     },
     {
       "sku": "BERM4995",
@@ -20392,7 +20392,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 185,
+      "stock": 183,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -20491,7 +20491,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "b76fbce665267a8b2cb0e662e30c83f0"
+      "data_hash": "532a291300936782d2a38d289c973209"
     },
     {
       "sku": "SHOR4495",
@@ -20519,7 +20519,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 134,
+      "stock": 133,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -20618,7 +20618,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "6686a537f8fd89774b181b3b7fae6678"
+      "data_hash": "59a92513ba6146a66311a476e19e283c"
     },
     {
       "sku": "TOP5804",
@@ -21272,7 +21272,7 @@
       },
       "regular_price": "",
       "sale_price": "",
-      "stock": 215,
+      "stock": 208,
       "weight": "",
       "dimensions": {
         "length": "",
@@ -21371,7 +21371,7 @@
           "attr3_val": ""
         }
       ],
-      "data_hash": "a26b09c85a35aea14881185e240e802b"
+      "data_hash": "e57a54d3ee5c8ba304b091fc6c9d3b87"
     },
     {
       "sku": "OFER8085",
@@ -21422,5 +21422,5 @@
       "data_hash": "b5e4e7229e50bb51360761cbe0e8930d"
     }
   ],
-  "timestamp_ms": 1798699448915
+  "timestamp_ms": 1798785843659
 }
